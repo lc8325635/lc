@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="color-scheme" content="light dark">
+
+        <title>Pre A Level</title>
+
+        <link rel="stylesheet" href="/lc/libs/picocss/pico.conditional.yellow.css" />
+        <link rel="stylesheet" href="/lc/css/base.css?v=0" />
+
+        <script>
+            window.lc = {"files": {}}
+        </script>
+        <script src="/lc/artifacts/XUSZN5ZB.js" type="module"></script>
+        
+    
+    <link rel="icon" type="image/png" href="/lc/lessons/img/logo.png" />
+
+    
+
+    </head>
+    <body>
+        
+    <header class="container">
+        <nav id="title-nav">
+            
+    <div class="pico">
+        <img src="/lc/lessons/img/logo.png" />
+        <a href="/lc/lessons/">
+            DHHQ Maths &amp; CS
+        </a>
+    </div>
+    <div>
+        <strong>Pre A Level</strong>
+    </div>
+
+        </nav>
+    </header>
+    <main id="centre-column" class="container">
+        
+<div class="handout hidden">
+<h1>Python Revision Sheet</h1>
+
+<section title="Introduction">
+    <p>This sheet reviews the core Python skills we have learned this term. It will help you prepare for your upcoming assessment. You can use this sheet in class, print it for practice, or study it online.</p>
+</section>
+
+<section title="Target">
+    <p>Python uses specific symbols for mathematical operations. Remember the difference between true division and integer division.</p>
+    <div class="textbox model">
+        <ul>
+            <li><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn><mo>/</mo><mn>2</mn></math> is true division (result: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2.5</mn></math>)</li>
+            <li><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn><mo>//</mo><mn>2</mn></math> is integer division (result: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math>)</li>
+            <li><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn><mo>%</mo><mn>2</mn></math> is modulo or remainder (result: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math>)</li>
+            <li><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn><mo>**</mo><mn>3</mn></math> is exponent or power (result: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn></math>)</li>
+        </ul>
+    </div>
+
+    <p>There are five core datatypes in Python.</p>
+    <div class="textbox model">
+        <ul>
+            <li><code>bool</code>: <code>True</code> or <code>False</code></li>
+            <li><code>int</code>: whole numbers (e.g., <code>42</code>)</li>
+            <li><code>float</code>: decimal numbers (e.g., <code>3.14</code>)</li>
+            <li><code>str</code>: text in quotes (e.g., <code>"hello"</code>)</li>
+            <li><code>list</code>: ordered collection in square brackets (e.g., <code>[1, 2, 3]</code>)</li>
+        </ul>
+    </div>
+    <p>Note: In Python, the words "list" and "array" mean the exact same thing. Below is a summary table:</p>
+    <table>
+        <tr>
+            <th>Datatype</th>
+            <th>Description</th>
+            <th>Example</th>
+        </tr>
+        <tr>
+            <td><code>bool</code></td>
+            <td>True or False value</td>
+            <td><code>True</code></td>
+        </tr>
+        <tr>
+            <td><code>int</code></td>
+            <td>Whole number</td>
+            <td><code>42</code></td>
+        </tr>
+        <tr>
+            <td><code>float</code></td>
+            <td>Decimal number</td>
+            <td><code>3.14</code></td>
+        </tr>
+        <tr>
+            <td><code>str</code></td>
+            <td>Text in quotes</td>
+            <td><code>"hello"</code></td>
+        </tr>
+        <tr>
+            <td><code>list</code></td>
+            <td>Ordered collection (same as "array")</td>
+            <td><code>[1, 2, 3]</code></td>
+        </tr>
+    </table>
+</section>
+
+<section title="Worked Examples">
+    <p>Below are examples of how to use these concepts in code.</p>
+    <ol class="questions">
+        <li>
+            <p><strong>Example 1:</strong> Ask the user for their age, convert it to a whole number, add 5, and print the result.</p>
+            <pre><code>user_input = input("Enter your age: ")
+age = int(user_input)
+future_age = age + 5
+print("In 5 years, you will be", future_age)</code></pre>
+            <p class="model"><strong>Note:</strong> We use <code>int()</code> to change the text from <code>input()</code> into a number so we can do maths with it.</p>
+        </li>
+        <li>
+            <p><strong>Example 2:</strong> Join two strings together and print a slice of the result.</p>
+            <pre><code>first = "sun"
+second = "day"
+word = first + second
+print(word[0:3])</code></pre>
+            <ol class="reasoning">
+                <li class="model">first + second = "sunday"</li>
+                <li class="model">⇒ indices are: s=0, u=1, n=2, d=3, a=4, y=5</li>
+                <li class="model">⇒ slice [0:3] gets indices 0, 1, and 2</li>
+                <li class="model">⇒ output is "sun"</li>
+            </ol>
+        </li>
+        <li>
+            <p><strong>Example 3:</strong> Create an array (list), add an item to it, and print the second item.</p>
+            <pre><code>colours = ["red", "green"]
+colours.append("blue")
+print(colours[1])</code></pre>
+            <p class="model"><strong>Note:</strong> Indexing starts at 0, so index 1 is the second item ("green").</p>
+        </li>
+        <li>
+            <p><strong>Example 4:</strong> Use a condition-controlled loop (<code>while</code>) and an <code>if</code>, <code>elif</code>, <code>else</code> statement.</p>
+            <pre><code>count = 1
+while count <= 3:
+    if count == 1:
+        print("First")
+    elif count == 2:
+        print("Second")
+    else:
+        print("Other")
+    count = count + 1</code></pre>
+        </li>
+    </ol>
+</section>
+
+<section title="Practice">
+    <p>Try these questions on your own. Reveal the model answers to check your work.</p>
+    <ol class="questions">
+        <li>
+            <p>What is the output of <code>print(17 // 5)</code> and <code>print(17 % 5)</code>?</p>
+            <ol class="reasoning">
+                <li class="model">17 ÷ 5 = 3 with a remainder of 2</li>
+                <li class="model">⇒ 17 // 5 = 3 (integer division)</li>
+                <li class="model">⇒ 17 % 5 = 2 (modulo)</li>
+            </ol>
+        </li>
+        <li>
+            <p>Write one line of code to ask the user for their favourite colour and store it in a variable called <code>colour</code>.</p>
+            <div class="model">
+                <pre><code>colour = input("Enter your favourite colour: ")</code></pre>
+            </div>
+        </li>
+        <li>
+            <p>Create a list called <code>scores</code> with the values 10, 20, and 30. Then append the value 40 to this list.</p>
+            <div class="model">
+                <pre><code>scores = [10, 20, 30]
+scores.append(40)</code></pre>
+            </div>
+        </li>
+        <li>
+            <p>Write a <code>while</code> loop that prints all even numbers from 2 to 10 (inclusive).</p>
+            <div class="model">
+                <pre><code>num = 2
+while num <= 10:
+    print(num)
+    num = num + 2</code></pre>
+            </div>
+        </li>
+        <li>
+            <p>Given the string <code>word = "computer"</code>, write code to print the slice "put".</p>
+            <ol class="reasoning">
+                <li class="model">word = "computer"</li>
+                <li class="model">⇒ indices are: c=0, o=1, m=2, p=3, u=4, t=5, e=6, r=7</li>
+                <li class="model">⇒ target "put" is at indices 3, 4, and 5</li>
+                <li class="model">⇒ slice syntax is [start : stop], where stop is exclusive</li>
+                <li class="model">⇒ word[3:6] extracts indices 3, 4, 5</li>
+            </ol>
+        </li>
+        <li>
+            <p>A student writes <code>age = input("Enter age: ")</code> and then <code>print(age + 5)</code>. Explain why this causes an error and write the corrected code.</p>
+            <div class="model">
+                <p>The <code>input()</code> function always returns a string (text). You cannot add a number (5) to a string. You must change the input to an integer first.</p>
+                <pre><code>age = int(input("Enter age: "))
+print(age + 5)</code></pre>
+            </div>
+        </li>
+    </ol>
+</section>
+
+</div>
+
+    </main>
+    <div id="global-menu"></div>
+
+    </body>
+</html>

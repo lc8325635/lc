@@ -1,0 +1,105 @@
+div.handout {
+    & mjx-container {
+        pointer-events: none;
+    }
+
+    & svg.geogebra-screenshot {
+        display: inline-block;
+        text-align: center;
+        max-height: 20rem;
+    }
+
+    & .model {
+        color: var(--pico-primary);
+    }
+
+    & li {
+        text-align: left;
+    }
+
+    & li.model {
+        border-bottom: dotted 1px var(--pico-color);
+    }
+
+    & .textbox {
+        display: flex;
+        flex-flow: column wrap;
+        justify-content: center;
+        border: 1px solid var(--pico-color);
+        padding: 1rem;
+        font-size: 200%;
+        text-align: center;
+    }
+
+    & h1 {
+        font-size: 1.5rem;
+        text-align: center;
+        break-after: avoid;
+    }
+
+    & h2 {
+        page-break-before: always;
+    }
+
+    & h2,h3 {
+        font-size: 1rem;
+        text-align: left;
+        break-after: avoid;
+    }
+
+    & ol.questions > li {
+        margin-top: 1rem;
+        break-inside: avoid;
+    }
+
+    & ol.reasoning {
+        list-style-type: none;
+        line-height: 2rem;
+        display: flex;
+        flex-flow: column wrap;
+        justify-content: stretch;
+
+        & > li {
+            padding: 0 1rem;
+        }
+    }
+
+    & .invisible {
+        opacity: 0;
+    }
+
+    & .ink {
+        transition: 1s ease-in-out;
+    }
+
+    & .clickable {
+        background: #9ed19900;
+        background: linear-gradient(
+            180deg,
+            rgba(128, 128, 128, 0) 0%,
+            rgba(128, 128, 128, 0.2) 50%,
+            rgba(128, 128, 128, 0) 100%
+        );
+    }
+
+    & pre {
+        display: block;
+        border: 1px solid var(--pico-primary-border);
+        background: var(--pico-background);
+        padding: 1rem;
+    }
+
+    & table {
+        border-collapse: collapse;
+
+        & th, td {
+            border: var(--pico-border-width) solid var(--pico-secondary-border);
+            padding: 0.25rem;
+        }
+
+        & th {
+            background: var(--pico-secondary-background);
+            color: var(--pico-secondary-inverse);
+        }
+    }
+}
