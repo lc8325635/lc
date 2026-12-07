@@ -1,0 +1,1211 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="color-scheme" content="light dark">
+
+        <title>Binomial Theorem 1</title>
+
+        <link rel="stylesheet" href="/lc/libs/picocss/pico.conditional.yellow.css" />
+        <link rel="stylesheet" href="/lc/css/base.css?v=0" />
+
+        <script>
+            window.lc = {"files": {}}
+        </script>
+        <script src="/lc/artifacts/XUSZN5ZB.js" type="module"></script>
+        
+    
+    <link rel="icon" type="image/png" href="/lc/lessons/img/logo.png" />
+
+    
+
+    </head>
+    <body>
+        
+    <header class="container">
+        <nav id="title-nav">
+            
+    <div class="pico">
+        <img src="/lc/lessons/img/logo.png" />
+        <a href="/lc/lessons/">
+            DHHQ Maths &amp; CS
+        </a>
+    </div>
+    <div>
+        <strong>Binomial Theorem 1</strong>
+    </div>
+
+        </nav>
+    </header>
+    <main id="centre-column" class="container">
+        
+<div class="handout hidden">
+  <h1>Introduction to the Binomial Theorem</h1>
+  <p>Cambridge International AS Mathematics (9709), Pure Mathematics 1.</p>
+
+  <section title="Introduction">
+    <p>The learning objective is to expand expressions of the form <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo></mrow><mi>n</mi></msup></math>, where <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi></math> is a positive integer, using Pascal's triangle and binomial coefficients (<strong>nCr</strong>).</p>
+    <p>In this lesson, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi></math> is a positive integer. A positive integer is a whole number greater than zero, for example 1, 2, 3 or 4.</p>
+    <p>A <strong>binomial</strong> is an expression with two terms. For example, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>+</mo><mn>3</mn></mrow></math> is a binomial. The two terms are <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math>.</p>
+    <p>Expand means to write an expression as a sum of terms, with no brackets left.</p>
+    <p>We will expand powers such as <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>3</mn><mo>)</mo></mrow><mn>5</mn></msup></math>. We will not multiply the brackets many times. There is a pattern we can use.</p>
+    <p>In <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo></mrow><mi>n</mi></msup></math>, the small <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi></math> is the <strong>power</strong>. It is also called the index.</p>
+    <p>First, expand some small powers by multiplying. This shows where the pattern comes from. Do not use Pascal's triangle yet.</p>
+
+    <ol class="questions">
+      <li>
+        <p>Expand <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo></mrow><mn>2</mn></msup></math>.</p>
+        <ul class="model">
+          <li>
+            <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo></mrow><mn>2</mn></msup></math> means <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo></mrow></math>.
+          </li>
+          <li>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo>
+                <mo>=</mo>
+                <mi>a</mi><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo>
+                <mo>+</mo>
+                <mi>b</mi><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo>
+              </mrow>
+            </math>
+          </li>
+          <li>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mi>a</mi><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo>
+                <mo>+</mo>
+                <mi>b</mi><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo>
+                <mo>=</mo>
+                <msup><mi>a</mi><mn>2</mn></msup>
+                <mo>+</mo>
+                <mi>a</mi><mi>b</mi>
+                <mo>+</mo>
+                <mi>b</mi><mi>a</mi>
+                <mo>+</mo>
+                <msup><mi>b</mi><mn>2</mn></msup>
+              </mrow>
+            </math>
+          </li>
+          <li>
+            <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>a</mi><mi>b</mi><mo>=</mo><mi>b</mi><mi>a</mi></mrow></math>, so <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>a</mi><mi>b</mi><mo>+</mo><mi>b</mi><mi>a</mi><mo>=</mo><mn>2</mn><mi>a</mi><mi>b</mi></mrow></math>.
+          </li>
+          <li>
+            Collect like terms:
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <msup><mrow><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo></mrow><mn>2</mn></msup>
+                <mo>=</mo>
+                <msup><mi>a</mi><mn>2</mn></msup>
+                <mo>+</mo>
+                <mn>2</mn><mi>a</mi><mi>b</mi>
+                <mo>+</mo>
+                <msup><mi>b</mi><mn>2</mn></msup>
+              </mrow>
+            </math>
+          </li>
+        </ul>
+      </li>
+      <li>
+        <p>Expand <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo></mrow><mn>3</mn></msup></math>. You may use your answer to question 1.</p>
+        <ul class="model">
+          <li>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <msup><mrow><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo></mrow><mn>3</mn></msup>
+                <mo>=</mo>
+                <mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo>
+                <msup><mrow><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo></mrow><mn>2</mn></msup>
+              </mrow>
+            </math>
+          </li>
+          <li>
+            From question 1, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mrow><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>a</mi><mi>b</mi><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></mrow></math>.
+          </li>
+          <li>
+            So
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <msup><mrow><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo></mrow><mn>3</mn></msup>
+                <mo>=</mo>
+                <mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo>
+                <mo>(</mo>
+                <msup><mi>a</mi><mn>2</mn></msup>
+                <mo>+</mo>
+                <mn>2</mn><mi>a</mi><mi>b</mi>
+                <mo>+</mo>
+                <msup><mi>b</mi><mn>2</mn></msup>
+                <mo>)</mo>
+              </mrow>
+            </math>
+          </li>
+          <li>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mi>a</mi><mo>(</mo><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>a</mi><mi>b</mi><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup><mo>)</mo>
+                <mo>=</mo>
+                <msup><mi>a</mi><mn>3</mn></msup>
+                <mo>+</mo>
+                <mn>2</mn><msup><mi>a</mi><mn>2</mn></msup><mi>b</mi>
+                <mo>+</mo>
+                <mi>a</mi><msup><mi>b</mi><mn>2</mn></msup>
+              </mrow>
+            </math>
+          </li>
+          <li>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mi>b</mi><mo>(</mo><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>a</mi><mi>b</mi><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup><mo>)</mo>
+                <mo>=</mo>
+                <msup><mi>a</mi><mn>2</mn></msup><mi>b</mi>
+                <mo>+</mo>
+                <mn>2</mn><mi>a</mi><msup><mi>b</mi><mn>2</mn></msup>
+                <mo>+</mo>
+                <msup><mi>b</mi><mn>3</mn></msup>
+              </mrow>
+            </math>
+          </li>
+          <li>
+            Add the two parts:
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <msup><mi>a</mi><mn>3</mn></msup>
+                <mo>+</mo>
+                <mn>2</mn><msup><mi>a</mi><mn>2</mn></msup><mi>b</mi>
+                <mo>+</mo>
+                <mi>a</mi><msup><mi>b</mi><mn>2</mn></msup>
+                <mo>+</mo>
+                <msup><mi>a</mi><mn>2</mn></msup><mi>b</mi>
+                <mo>+</mo>
+                <mn>2</mn><mi>a</mi><msup><mi>b</mi><mn>2</mn></msup>
+                <mo>+</mo>
+                <msup><mi>b</mi><mn>3</mn></msup>
+              </mrow>
+            </math>
+          </li>
+          <li>
+            Collect like terms. <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><msup><mi>a</mi><mn>2</mn></msup><mi>b</mi><mo>+</mo><msup><mi>a</mi><mn>2</mn></msup><mi>b</mi><mo>=</mo><mn>3</mn><msup><mi>a</mi><mn>2</mn></msup><mi>b</mi></mrow></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>a</mi><msup><mi>b</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>a</mi><msup><mi>b</mi><mn>2</mn></msup><mo>=</mo><mn>3</mn><mi>a</mi><msup><mi>b</mi><mn>2</mn></msup></mrow></math>.
+          </li>
+          <li>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <msup><mrow><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo></mrow><mn>3</mn></msup>
+                <mo>=</mo>
+                <msup><mi>a</mi><mn>3</mn></msup>
+                <mo>+</mo>
+                <mn>3</mn><msup><mi>a</mi><mn>2</mn></msup><mi>b</mi>
+                <mo>+</mo>
+                <mn>3</mn><mi>a</mi><msup><mi>b</mi><mn>2</mn></msup>
+                <mo>+</mo>
+                <msup><mi>b</mi><mn>3</mn></msup>
+              </mrow>
+            </math>
+          </li>
+        </ul>
+      </li>
+      <li>
+        <p>Expand <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo>)</mo></mrow><mn>3</mn></msup></math>.</p>
+        <ul class="model">
+          <li>
+            First expand the square:
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <msup><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo>)</mo></mrow><mn>2</mn></msup>
+                <mo>=</mo>
+                <msup><mi>x</mi><mn>2</mn></msup>
+                <mo>+</mo>
+                <mn>2</mn><mo>⋅</mo><mi>x</mi><mo>⋅</mo><mn>2</mn>
+                <mo>+</mo>
+                <msup><mn>2</mn><mn>2</mn></msup>
+                <mo>=</mo>
+                <msup><mi>x</mi><mn>2</mn></msup>
+                <mo>+</mo>
+                <mn>4</mn><mi>x</mi>
+                <mo>+</mo>
+                <mn>4</mn>
+              </mrow>
+            </math>
+          </li>
+          <li>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <msup><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo>)</mo></mrow><mn>3</mn></msup>
+                <mo>=</mo>
+                <mo>(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo>)</mo>
+                <mo>(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>4</mn><mo>)</mo>
+              </mrow>
+            </math>
+          </li>
+          <li>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mi>x</mi><mo>(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>4</mn><mo>)</mo>
+                <mo>=</mo>
+                <msup><mi>x</mi><mn>3</mn></msup>
+                <mo>+</mo>
+                <mn>4</mn><msup><mi>x</mi><mn>2</mn></msup>
+                <mo>+</mo>
+                <mn>4</mn><mi>x</mi>
+              </mrow>
+            </math>
+          </li>
+          <li>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>2</mn><mo>(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>4</mn><mo>)</mo>
+                <mo>=</mo>
+                <mn>2</mn><msup><mi>x</mi><mn>2</mn></msup>
+                <mo>+</mo>
+                <mn>8</mn><mi>x</mi>
+                <mo>+</mo>
+                <mn>8</mn>
+              </mrow>
+            </math>
+          </li>
+          <li>
+            Add the two parts:
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <msup><mi>x</mi><mn>3</mn></msup>
+                <mo>+</mo>
+                <mn>4</mn><msup><mi>x</mi><mn>2</mn></msup>
+                <mo>+</mo>
+                <mn>4</mn><mi>x</mi>
+                <mo>+</mo>
+                <mn>2</mn><msup><mi>x</mi><mn>2</mn></msup>
+                <mo>+</mo>
+                <mn>8</mn><mi>x</mi>
+                <mo>+</mo>
+                <mn>8</mn>
+              </mrow>
+            </math>
+          </li>
+          <li>
+            Collect like terms. <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>6</mn><msup><mi>x</mi><mn>2</mn></msup></mrow></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mi>x</mi><mo>+</mo><mn>8</mn><mi>x</mi><mo>=</mo><mn>12</mn><mi>x</mi></mrow></math>.
+          </li>
+          <li>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <msup><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo>)</mo></mrow><mn>3</mn></msup>
+                <mo>=</mo>
+                <msup><mi>x</mi><mn>3</mn></msup>
+                <mo>+</mo>
+                <mn>6</mn><msup><mi>x</mi><mn>2</mn></msup>
+                <mo>+</mo>
+                <mn>12</mn><mi>x</mi>
+                <mo>+</mo>
+                <mn>8</mn>
+              </mrow>
+            </math>
+          </li>
+        </ul>
+      </li>
+    </ol>
+
+    <p>A <strong>coefficient</strong> is the number in front of a term. The coefficients are 1, 2, 1 and 1, 3, 3, 1. These numbers come from <strong>Pascal's triangle</strong>.</p>
+    <ul>
+      <li>In <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo></mrow><mn>2</mn></msup></math>, the coefficients are 1, 2, 1.</li>
+      <li>In <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo></mrow><mn>3</mn></msup></math>, the coefficients are 1, 3, 3, 1.</li>
+    </ul>
+    <p>In these two expansions, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>a</mi></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>b</mi></math> have no extra number in front. So the coefficients are exactly the numbers from Pascal's triangle.</p>
+    <p>In <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo>)</mo></mrow><mn>3</mn></msup></math>, the second term is 2. The powers of 2 change the numbers in front of the terms. The next sections show how to do this.</p>
+  </section>
+
+  <section title="Pascal's Triangle">
+    <p><strong>Pascal's triangle</strong> is a triangle of numbers. Each row gives coefficients for one power.</p>
+    <p>How to build Pascal's triangle:</p>
+    <ul>
+      <li>Each row starts with 1 and ends with 1.</li>
+      <li>Every other number is the sum of the two numbers above it.</li>
+    </ul>
+    <p>Here is how to build one row from the row above it.</p>
+    <ul>
+      <li>The row for power 4 is 1, 4, 6, 4, 1.</li>
+      <li>Start the next row with 1.</li>
+      <li>Add each pair of numbers above: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>5</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mo>+</mo><mn>6</mn><mo>=</mo><mn>10</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>10</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>5</mn></mrow></math>.</li>
+      <li>End the row with 1.</li>
+      <li>The row for power 5 is 1, 5, 10, 10, 5, 1.</li>
+    </ul>
+    <p>The rows for powers 0 to 5 are:</p>
+    <ul>
+      <li>Power 0: 1</li>
+      <li>Power 1: 1, 1</li>
+      <li>Power 2: 1, 2, 1</li>
+      <li>Power 3: 1, 3, 3, 1</li>
+      <li>Power 4: 1, 4, 6, 4, 1</li>
+      <li>Power 5: 1, 5, 10, 10, 5, 1</li>
+    </ul>
+    <p>The row for power <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi></math> has <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></math> numbers.</p>
+    <p>Link these rows to the expansions you have already done:</p>
+    <ul>
+      <li>The row for power 2 is 1, 2, 1. These are the coefficients of <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo></mrow><mn>2</mn></msup></math>.</li>
+      <li>The row for power 3 is 1, 3, 3, 1. These are the coefficients of <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo></mrow><mn>3</mn></msup></math>.</li>
+    </ul>
+    <p>Continue Pascal's triangle for 3 more rows. Use the same rule. Each row starts with 1 and ends with 1. Every other number is the sum of the two numbers above it.</p>
+    <ul>
+      <li>Power 6: <span class="model">1, 6, 15, 20, 15, 6, 1</span></li>
+      <li>Power 7: <span class="model">1, 7, 21, 35, 35, 21, 7, 1</span></li>
+      <li>Power 8: <span class="model">1, 8, 28, 56, 70, 56, 28, 8, 1</span></li>
+    </ul>
+    <p>How to use a row:</p>
+    <ul>
+      <li>For <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo></mrow><mi>n</mi></msup></math>, the coefficients are the numbers in the row for power <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi></math>.</li>
+      <li>Powers of <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>a</mi></math> go down by 1. They go from <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi></math> down to 0.</li>
+      <li>Powers of <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>b</mi></math> go up by 1. They go from 0 up to <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi></math>.</li>
+      <li>In every term, the two powers add to <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi></math>.</li>
+    </ul>
+    <p>Check this with <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo></mrow><mn>3</mn></msup></math>.</p>
+    <ul>
+      <li>The row for power 3 is 1, 3, 3, 1.</li>
+      <li>Powers of <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>a</mi></math>: 3, 2, 1, 0.</li>
+      <li>Powers of <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>b</mi></math>: 0, 1, 2, 3.</li>
+      <li>
+        The terms are
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>1</mn><mo>⋅</mo><msup><mi>a</mi><mn>3</mn></msup><msup><mi>b</mi><mn>0</mn></msup>
+            <mo>+</mo>
+            <mn>3</mn><mo>⋅</mo><msup><mi>a</mi><mn>2</mn></msup><msup><mi>b</mi><mn>1</mn></msup>
+            <mo>+</mo>
+            <mn>3</mn><mo>⋅</mo><msup><mi>a</mi><mn>1</mn></msup><msup><mi>b</mi><mn>2</mn></msup>
+            <mo>+</mo>
+            <mn>1</mn><mo>⋅</mo><msup><mi>a</mi><mn>0</mn></msup><msup><mi>b</mi><mn>3</mn></msup>
+          </mrow>
+        </math>.
+      </li>
+      <li>Remember that <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi>a</mi><mn>0</mn></msup><mo>=</mo><mn>1</mn></mrow></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi>b</mi><mn>0</mn></msup><mo>=</mo><mn>1</mn></mrow></math>.</li>
+      <li>
+        So
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <msup><mrow><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo></mrow><mn>3</mn></msup>
+            <mo>=</mo>
+            <msup><mi>a</mi><mn>3</mn></msup>
+            <mo>+</mo>
+            <mn>3</mn><msup><mi>a</mi><mn>2</mn></msup><mi>b</mi>
+            <mo>+</mo>
+            <mn>3</mn><mi>a</mi><msup><mi>b</mi><mn>2</mn></msup>
+            <mo>+</mo>
+            <msup><mi>b</mi><mn>3</mn></msup>
+          </mrow>
+        </math>.
+      </li>
+      <li>In each term, the powers add to 3. For example, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>3</mn></mrow></math>.</li>
+    </ul>
+  </section>
+
+  <section title="Binomial Coefficients and the Calculator">
+    <p>Each number in Pascal's triangle is a <strong>binomial coefficient</strong>.</p>
+    <p>The coefficient in position <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>r</mi></math> in the row for power <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi></math> is written <strong>nCr</strong>. Count <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>r</mi></math> from 0, not from 1. We also call <strong>nCr</strong> "n choose r".</p>
+    <p>In MathML we write <strong>nCr</strong> like this:</p>
+    <p>
+      <math display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mo>(</mo>
+          <mfrac linethickness="0">
+            <mi>n</mi>
+            <mi>r</mi>
+          </mfrac>
+          <mo>)</mo>
+        </mrow>
+      </math>
+    </p>
+    <ul>
+      <li>The first number in the row is <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mfrac linethickness="0"><mi>n</mi><mn>0</mn></mfrac><mo>)</mo></mrow></math>. It is always 1.</li>
+      <li>The next number is <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mfrac linethickness="0"><mi>n</mi><mn>1</mn></mfrac><mo>)</mo></mrow></math>.</li>
+      <li>The last number is <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mfrac linethickness="0"><mi>n</mi><mi>n</mi></mfrac><mo>)</mo></mrow></math>. It is always 1.</li>
+    </ul>
+    <p>The formula is:</p>
+    <p>
+      <math display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mo>(</mo>
+          <mfrac linethickness="0">
+            <mi>n</mi>
+            <mi>r</mi>
+          </mfrac>
+          <mo>)</mo>
+          <mo>=</mo>
+          <mfrac>
+            <mrow>
+              <mi>n</mi><mo>!</mo>
+            </mrow>
+            <mrow>
+              <mi>r</mi><mo>!</mo>
+              <mo>(</mo><mi>n</mi><mo>-</mo><mi>r</mi><mo>)</mo><mo>!</mo>
+            </mrow>
+          </mfrac>
+        </mrow>
+      </math>
+    </p>
+    <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>n</mi><mo>!</mo></mrow></math> is called <strong>n factorial</strong>.</p>
+    <ul>
+      <li><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>n</mi><mo>!</mo></mrow></math> means <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>n</mi><mo>×</mo><mo>(</mo><mi>n</mi><mo>-</mo><mn>1</mn><mo>)</mo><mo>×</mo><mo>⋯</mo><mo>×</mo><mn>1</mn></mrow></math>.</li>
+      <li>For example, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mo>!</mo><mo>=</mo><mn>5</mn><mo>×</mo><mn>4</mn><mo>×</mo><mn>3</mn><mo>×</mo><mn>2</mn><mo>×</mo><mn>1</mn><mo>=</mo><mn>120</mn></mrow></math>.</li>
+      <li>By definition, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>0</mn><mo>!</mo><mo>=</mo><mn>1</mn></mrow></math>. You need this when <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>r</mi><mo>=</mo><mn>0</mn></math>.</li>
+    </ul>
+    <p>Check the formula with <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mfrac linethickness="0"><mn>5</mn><mn>2</mn></mfrac><mo>)</mo></mrow></math>. This is 5C2.</p>
+    <ul>
+      <li>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo>
+            <mfrac linethickness="0"><mn>5</mn><mn>2</mn></mfrac>
+            <mo>)</mo>
+            <mo>=</mo>
+            <mfrac>
+              <mrow><mn>5</mn><mo>!</mo></mrow>
+              <mrow><mn>2</mn><mo>!</mo><mo>×</mo><mn>3</mn><mo>!</mo></mrow>
+            </mfrac>
+          </mrow>
+        </math>
+      </li>
+      <li>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mfrac>
+              <mrow><mn>5</mn><mo>×</mo><mn>4</mn><mo>×</mo><mn>3</mn><mo>×</mo><mn>2</mn><mo>×</mo><mn>1</mn></mrow>
+              <mrow><mn>2</mn><mo>×</mo><mn>1</mn><mo>×</mo><mn>3</mn><mo>×</mo><mn>2</mn><mo>×</mo><mn>1</mn></mrow>
+            </mfrac>
+          </mrow>
+        </math>
+      </li>
+      <li>The factors in <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>!</mo></mrow></math> cancel. There is a short way: multiply only <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>r</mi></math> factors on the top and <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>r</mi></math> factors on the bottom.</li>
+      <li>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo>
+            <mfrac linethickness="0"><mn>5</mn><mn>2</mn></mfrac>
+            <mo>)</mo>
+            <mo>=</mo>
+            <mfrac>
+              <mrow><mn>5</mn><mo>×</mo><mn>4</mn></mrow>
+              <mrow><mn>2</mn><mo>×</mo><mn>1</mn></mrow>
+            </mfrac>
+            <mo>=</mo>
+            <mfrac><mn>20</mn><mn>2</mn></mfrac>
+            <mo>=</mo>
+            <mn>10</mn>
+          </mrow>
+        </math>
+      </li>
+      <li>So 5C2 = 10.</li>
+      <li>This matches Pascal's triangle. In the row for power 5, the number for <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>r</mi><mo>=</mo><mn>2</mn></mrow></math> is 10. Count from 0: the numbers are for <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>r</mi><mo>=</mo><mn>0</mn></math>, 1, 2, 3, 4, 5.</li>
+    </ul>
+    <p>Two quick checks from the formula and from the triangle:</p>
+    <ul>
+      <li><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mfrac linethickness="0"><mi>n</mi><mn>0</mn></mfrac><mo>)</mo><mo>=</mo><mn>1</mn></mrow></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mfrac linethickness="0"><mi>n</mi><mi>n</mi></mfrac><mo>)</mo><mo>=</mo><mn>1</mn></mrow></math>. These are the 1s at the ends of each row.</li>
+      <li><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mfrac linethickness="0"><mi>n</mi><mn>1</mn></mfrac><mo>)</mo><mo>=</mo><mi>n</mi></mrow></math>. For example, 5C1 = 5. This is the second number in the row for power 5.</li>
+    </ul>
+    <p>You can find <strong>nCr</strong> on a scientific calculator. Do not use a graphical calculator.</p>
+    <ul>
+      <li>Enter <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi></math>.</li>
+      <li>Press the <strong>nCr</strong> button.</li>
+      <li>On many Casio school calculators, press SHIFT, then the ÷ key. nCr is printed above ÷.</li>
+      <li>On some calculators, nCr is in a probability menu.</li>
+      <li>Enter <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>r</mi></math>.</li>
+      <li>Press =.</li>
+    </ul>
+    <p>Calculator example: find 6 nCr 2.</p>
+    <ul>
+      <li>Enter 6.</li>
+      <li>Press <strong>nCr</strong>.</li>
+      <li>Enter 2.</li>
+      <li>Press =.</li>
+      <li>The calculator shows 15. So 6 nCr 2 = 15.</li>
+      <li>Check this against the row for power 6.</li>
+      <li>The row for power 6 is 1, 6, 15, 20, 15, 6, 1.</li>
+      <li>Count from <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>r</mi><mo>=</mo><mn>0</mn></mrow></math>. The first number, 1, is <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>r</mi><mo>=</mo><mn>0</mn></mrow></math>. The next number, 6, is <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>r</mi><mo>=</mo><mn>1</mn></mrow></math>. The next number, 15, is <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>r</mi><mo>=</mo><mn>2</mn></mrow></math>.</li>
+      <li>The calculator and Pascal's triangle give the same value.</li>
+    </ul>
+    <p>For a small power, you can use Pascal's triangle or the <strong>nCr</strong> button. Both give the same coefficients.</p>
+    <p>The <strong>binomial theorem</strong> for a positive integer <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi></math> is:</p>
+    <p>
+      <math display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <msup>
+            <mrow><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo></mrow>
+            <mi>n</mi>
+          </msup>
+          <mo>=</mo>
+          <mo>(</mo><mfrac linethickness="0"><mi>n</mi><mn>0</mn></mfrac><mo>)</mo>
+          <msup><mi>a</mi><mi>n</mi></msup>
+          <mo>+</mo>
+          <mo>(</mo><mfrac linethickness="0"><mi>n</mi><mn>1</mn></mfrac><mo>)</mo>
+          <msup><mi>a</mi><mrow><mi>n</mi><mo>-</mo><mn>1</mn></mrow></msup>
+          <mi>b</mi>
+          <mo>+</mo>
+          <mo>(</mo><mfrac linethickness="0"><mi>n</mi><mn>2</mn></mfrac><mo>)</mo>
+          <msup><mi>a</mi><mrow><mi>n</mi><mo>-</mo><mn>2</mn></mrow></msup>
+          <msup><mi>b</mi><mn>2</mn></msup>
+          <mo>+</mo>
+          <mo>...</mo>
+          <mo>+</mo>
+          <mo>(</mo><mfrac linethickness="0"><mi>n</mi><mi>n</mi></mfrac><mo>)</mo>
+          <msup><mi>b</mi><mi>n</mi></msup>
+        </mrow>
+      </math>
+    </p>
+    <p>In <strong>nCr</strong> notation, this is:</p>
+    <p>nC0 <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>a</mi><mi>n</mi></msup></math> + nC1 <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi>a</mi><mrow><mi>n</mi><mo>-</mo><mn>1</mn></mrow></msup><mi>b</mi></mrow></math> + nC2 <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi>a</mi><mrow><mi>n</mi><mo>-</mo><mn>2</mn></mrow></msup><msup><mi>b</mi><mn>2</mn></msup></mrow></math> + ... + nCn <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>b</mi><mi>n</mi></msup></math>.</p>
+    <p>Rules:</p>
+    <ul>
+      <li>There are <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></math> terms.</li>
+      <li>The coefficients are nC0, nC1, nC2, ..., nCn. These are the numbers in the row for power <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi></math>.</li>
+      <li>The powers of <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>a</mi></math> decrease from <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi></math> to 0.</li>
+      <li>The powers of <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>b</mi></math> increase from 0 to <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi></math>.</li>
+      <li>For each term, the powers add to <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi></math>.</li>
+      <li>Write the terms from the highest power of <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>a</mi></math> to the lowest power of <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>a</mi></math>.</li>
+      <li>In the final answer, do not write a power of 0. Use <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi>a</mi><mn>0</mn></msup><mo>=</mo><mn>1</mn></mrow></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi>b</mi><mn>0</mn></msup><mo>=</mo><mn>1</mn></mrow></math>.</li>
+    </ul>
+    <p>If the second term is negative, write <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><mi>a</mi><mo>-</mo><mi>b</mi><mo>)</mo></mrow><mi>n</mi></msup></math> as <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><mi>a</mi><mo>+</mo><mo>(</mo><mo>-</mo><mi>b</mi><mo>)</mo><mo>)</mo></mrow><mi>n</mi></msup></math>.</p>
+    <p>The signs then alternate. This means the signs go +, −, +, −, and so on.</p>
+    <ul>
+      <li>
+        Compare
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <msup><mrow><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo></mrow><mn>3</mn></msup>
+            <mo>=</mo>
+            <msup><mi>a</mi><mn>3</mn></msup>
+            <mo>+</mo>
+            <mn>3</mn><msup><mi>a</mi><mn>2</mn></msup><mi>b</mi>
+            <mo>+</mo>
+            <mn>3</mn><mi>a</mi><msup><mi>b</mi><mn>2</mn></msup>
+            <mo>+</mo>
+            <msup><mi>b</mi><mn>3</mn></msup>
+          </mrow>
+        </math>
+        with
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <msup><mrow><mo>(</mo><mi>a</mi><mo>-</mo><mi>b</mi><mo>)</mo></mrow><mn>3</mn></msup>
+            <mo>=</mo>
+            <msup><mi>a</mi><mn>3</mn></msup>
+            <mo>-</mo>
+            <mn>3</mn><msup><mi>a</mi><mn>2</mn></msup><mi>b</mi>
+            <mo>+</mo>
+            <mn>3</mn><mi>a</mi><msup><mi>b</mi><mn>2</mn></msup>
+            <mo>-</mo>
+            <msup><mi>b</mi><mn>3</mn></msup>
+          </mrow>
+        </math>.
+      </li>
+      <li>The coefficients are the same. Only the signs change.</li>
+      <li>An even power of a negative term is positive. An odd power of a negative term is negative.</li>
+      <li>For example, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mi>x</mi><mo>)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup></mrow></math>, which is positive. <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mi>x</mi><mo>)</mo></mrow><mn>3</mn></msup><mo>=</mo><mo>-</mo><mn>8</mn><msup><mi>x</mi><mn>3</mn></msup></mrow></math>, which is negative.</li>
+    </ul>
+  </section>
+
+  <section title="Examples">
+    <p>Study each step. Then use the same method in the practice questions.</p>
+    <p>You can use Pascal's triangle or <strong>nCr</strong>. Show the coefficients and the powers.</p>
+
+    <p><strong>Worked example 1.</strong> Expand <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>3</mn><mo>)</mo></mrow><mn>5</mn></msup></math>.</p>
+    <ul>
+      <li>
+        Here <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>n</mi><mo>=</mo><mn>5</mn></mrow></math>. There are <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>6</mn></mrow></math> terms.
+      </li>
+      <li>
+        The row for power 5 is 1, 5, 10, 10, 5, 1.
+      </li>
+      <li>
+        These coefficients are 5C0, 5C1, 5C2, 5C3, 5C4 and 5C5.
+      </li>
+      <li>
+        The powers of <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> go down: <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>x</mi><mn>5</mn></msup></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>x</mi><mn>4</mn></msup></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>x</mi><mn>3</mn></msup></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>x</mi><mn>2</mn></msup></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>, and <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>x</mi><mn>0</mn></msup></math>.
+      </li>
+      <li>
+        The powers of 3 go up: <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>3</mn><mn>0</mn></msup></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>3</mn><mn>1</mn></msup></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>3</mn><mn>2</mn></msup></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>3</mn><mn>3</mn></msup></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>3</mn><mn>4</mn></msup></math>, and <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>3</mn><mn>5</mn></msup></math>.
+      </li>
+      <li>
+        Calculate the powers of 3:
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mn>3</mn><mn>0</mn></msup><mo>=</mo><mn>1</mn></mrow></math>,
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mn>3</mn><mn>1</mn></msup><mo>=</mo><mn>3</mn></mrow></math>,
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mn>3</mn><mn>2</mn></msup><mo>=</mo><mn>9</mn></mrow></math>,
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mn>3</mn><mn>3</mn></msup><mo>=</mo><mn>27</mn></mrow></math>,
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mn>3</mn><mn>4</mn></msup><mo>=</mo><mn>81</mn></mrow></math>,
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mn>3</mn><mn>5</mn></msup><mo>=</mo><mn>243</mn></mrow></math>.
+      </li>
+      <li>
+        Write each term with its coefficient and its power of 3:
+        <math display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <msup><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>3</mn><mo>)</mo></mrow><mn>5</mn></msup>
+            <mo>=</mo>
+            <msup><mi>x</mi><mn>5</mn></msup>
+            <mo>+</mo>
+            <mn>5</mn><mo>⋅</mo><msup><mi>x</mi><mn>4</mn></msup><mo>⋅</mo><mn>3</mn>
+            <mo>+</mo>
+            <mn>10</mn><mo>⋅</mo><msup><mi>x</mi><mn>3</mn></msup><mo>⋅</mo><mn>9</mn>
+            <mo>+</mo>
+            <mn>10</mn><mo>⋅</mo><msup><mi>x</mi><mn>2</mn></msup><mo>⋅</mo><mn>27</mn>
+            <mo>+</mo>
+            <mn>5</mn><mo>⋅</mo><mi>x</mi><mo>⋅</mo><mn>81</mn>
+            <mo>+</mo>
+            <mn>243</mn>
+          </mrow>
+        </math>
+      </li>
+      <li>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mo>×</mo><mn>3</mn><mo>=</mo><mn>15</mn></mrow></math>, so the second term is <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>15</mn><msup><mi>x</mi><mn>4</mn></msup></mrow></math>.
+      </li>
+      <li>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>10</mn><mo>×</mo><mn>9</mn><mo>=</mo><mn>90</mn></mrow></math>, so the third term is <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>90</mn><msup><mi>x</mi><mn>3</mn></msup></mrow></math>.
+      </li>
+      <li>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>10</mn><mo>×</mo><mn>27</mn><mo>=</mo><mn>270</mn></mrow></math>, so the fourth term is <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>270</mn><msup><mi>x</mi><mn>2</mn></msup></mrow></math>.
+      </li>
+      <li>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mo>×</mo><mn>81</mn><mo>=</mo><mn>405</mn></mrow></math>, so the fifth term is <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>405</mn><mi>x</mi></mrow></math>.
+      </li>
+      <li>
+        The last term is 243.
+      </li>
+      <li>
+        <math display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <msup><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>3</mn><mo>)</mo></mrow><mn>5</mn></msup>
+            <mo>=</mo>
+            <msup><mi>x</mi><mn>5</mn></msup>
+            <mo>+</mo>
+            <mn>15</mn><msup><mi>x</mi><mn>4</mn></msup>
+            <mo>+</mo>
+            <mn>90</mn><msup><mi>x</mi><mn>3</mn></msup>
+            <mo>+</mo>
+            <mn>270</mn><msup><mi>x</mi><mn>2</mn></msup>
+            <mo>+</mo>
+            <mn>405</mn><mi>x</mi>
+            <mo>+</mo>
+            <mn>243</mn>
+          </mrow>
+        </math>
+      </li>
+    </ul>
+
+    <p><strong>Worked example 2.</strong> Expand <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>+</mo><mfrac><mn>3</mn><mi>x</mi></mfrac><mo>)</mo></mrow><mn>6</mn></msup></math>.</p>
+    <ul>
+      <li>
+        Here <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>n</mi><mo>=</mo><mn>6</mn></mrow></math>. There are <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>7</mn></mrow></math> terms.
+      </li>
+      <li>
+        The row for power 6 is 1, 6, 15, 20, 15, 6, 1.
+      </li>
+      <li>
+        So 6C0 = 1, 6C1 = 6, 6C2 = 15, 6C3 = 20, 6C4 = 15, 6C5 = 6 and 6C6 = 1.
+      </li>
+      <li>
+        For each value of <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>r</mi></math>, the term is 6C<math xmlns="http://www.w3.org/1998/Math/MathML"><mi>r</mi></math> multiplied by <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>)</mo></mrow><mrow><mn>6</mn><mo>-</mo><mi>r</mi></mrow></msup></math> and by <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><mfrac><mn>3</mn><mi>x</mi></mfrac><mo>)</mo></mrow><mi>r</mi></msup></math>.
+      </li>
+      <li>
+        When <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>r</mi><mo>=</mo><mn>0</mn></mrow></math>:
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo><mfrac linethickness="0"><mn>6</mn><mn>0</mn></mfrac><mo>)</mo>
+            <msup><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>)</mo></mrow><mn>6</mn></msup>
+            <mo>=</mo>
+            <msup><mn>2</mn><mn>6</mn></msup><msup><mi>x</mi><mn>6</mn></msup>
+            <mo>=</mo>
+            <mn>64</mn><msup><mi>x</mi><mn>6</mn></msup>
+          </mrow>
+        </math>
+      </li>
+      <li>
+        When <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>r</mi><mo>=</mo><mn>1</mn></mrow></math>: first, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>)</mo></mrow><mn>5</mn></msup><mo>=</mo><msup><mn>2</mn><mn>5</mn></msup><msup><mi>x</mi><mn>5</mn></msup><mo>=</mo><mn>32</mn><msup><mi>x</mi><mn>5</mn></msup></mrow></math>.
+      </li>
+      <li>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo><mfrac linethickness="0"><mn>6</mn><mn>1</mn></mfrac><mo>)</mo>
+            <msup><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>)</mo></mrow><mn>5</mn></msup>
+            <mfrac><mn>3</mn><mi>x</mi></mfrac>
+            <mo>=</mo>
+            <mn>6</mn><mo>⋅</mo><mn>32</mn><msup><mi>x</mi><mn>5</mn></msup><mo>⋅</mo><mfrac><mn>3</mn><mi>x</mi></mfrac>
+          </mrow>
+        </math>
+      </li>
+      <li>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mo>×</mo><mn>32</mn><mo>×</mo><mn>3</mn><mo>=</mo><mn>576</mn></mrow></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi>x</mi><mn>5</mn></msup><mo>/</mo><mi>x</mi><mo>=</mo><msup><mi>x</mi><mn>4</mn></msup></mrow></math>. This term is <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>576</mn><msup><mi>x</mi><mn>4</mn></msup></mrow></math>.
+      </li>
+      <li>
+        When <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>r</mi><mo>=</mo><mn>2</mn></mrow></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>)</mo></mrow><mn>4</mn></msup><mo>=</mo><mn>16</mn><msup><mi>x</mi><mn>4</mn></msup></mrow></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mrow><mo>(</mo><mfrac><mn>3</mn><mi>x</mi></mfrac><mo>)</mo></mrow><mn>2</mn></msup><mo>=</mo><mfrac><mn>9</mn><msup><mi>x</mi><mn>2</mn></msup></mfrac></mrow></math>.
+      </li>
+      <li>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo><mfrac linethickness="0"><mn>6</mn><mn>2</mn></mfrac><mo>)</mo>
+            <msup><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>)</mo></mrow><mn>4</mn></msup>
+            <msup><mrow><mo>(</mo><mfrac><mn>3</mn><mi>x</mi></mfrac><mo>)</mo></mrow><mn>2</mn></msup>
+            <mo>=</mo>
+            <mn>15</mn><mo>⋅</mo><mn>16</mn><msup><mi>x</mi><mn>4</mn></msup><mo>⋅</mo><mfrac><mn>9</mn><msup><mi>x</mi><mn>2</mn></msup></mfrac>
+          </mrow>
+        </math>
+      </li>
+      <li>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>15</mn><mo>×</mo><mn>16</mn><mo>×</mo><mn>9</mn><mo>=</mo><mn>2160</mn></mrow></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi>x</mi><mn>4</mn></msup><mo>/</mo><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></math>. This term is <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2160</mn><msup><mi>x</mi><mn>2</mn></msup></mrow></math>.
+      </li>
+      <li>
+        When <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>r</mi><mo>=</mo><mn>3</mn></mrow></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>)</mo></mrow><mn>3</mn></msup><mo>=</mo><mn>8</mn><msup><mi>x</mi><mn>3</mn></msup></mrow></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mrow><mo>(</mo><mfrac><mn>3</mn><mi>x</mi></mfrac><mo>)</mo></mrow><mn>3</mn></msup><mo>=</mo><mfrac><mn>27</mn><msup><mi>x</mi><mn>3</mn></msup></mfrac></mrow></math>.
+      </li>
+      <li>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo><mfrac linethickness="0"><mn>6</mn><mn>3</mn></mfrac><mo>)</mo>
+            <msup><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>)</mo></mrow><mn>3</mn></msup>
+            <msup><mrow><mo>(</mo><mfrac><mn>3</mn><mi>x</mi></mfrac><mo>)</mo></mrow><mn>3</mn></msup>
+            <mo>=</mo>
+            <mn>20</mn><mo>⋅</mo><mn>8</mn><msup><mi>x</mi><mn>3</mn></msup><mo>⋅</mo><mfrac><mn>27</mn><msup><mi>x</mi><mn>3</mn></msup></mfrac>
+            <mo>=</mo>
+            <mn>4320</mn>
+          </mrow>
+        </math>
+      </li>
+      <li>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>20</mn><mo>×</mo><mn>8</mn><mo>×</mo><mn>27</mn><mo>=</mo><mn>4320</mn></mrow></math>. The powers of <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> cancel, because <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi>x</mi><mn>3</mn></msup><mo>/</mo><msup><mi>x</mi><mn>3</mn></msup><mo>=</mo><mn>1</mn></mrow></math>. This term is the constant 4320.
+      </li>
+      <li>
+        When <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>r</mi><mo>=</mo><mn>4</mn></mrow></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup></mrow></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mrow><mo>(</mo><mfrac><mn>3</mn><mi>x</mi></mfrac><mo>)</mo></mrow><mn>4</mn></msup><mo>=</mo><mfrac><mn>81</mn><msup><mi>x</mi><mn>4</mn></msup></mfrac></mrow></math>.
+      </li>
+      <li>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo><mfrac linethickness="0"><mn>6</mn><mn>4</mn></mfrac><mo>)</mo>
+            <msup><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>)</mo></mrow><mn>2</mn></msup>
+            <msup><mrow><mo>(</mo><mfrac><mn>3</mn><mi>x</mi></mfrac><mo>)</mo></mrow><mn>4</mn></msup>
+            <mo>=</mo>
+            <mn>15</mn><mo>⋅</mo><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>⋅</mo><mfrac><mn>81</mn><msup><mi>x</mi><mn>4</mn></msup></mfrac>
+          </mrow>
+        </math>
+      </li>
+      <li>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>15</mn><mo>×</mo><mn>4</mn><mo>×</mo><mn>81</mn><mo>=</mo><mn>4860</mn></mrow></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>/</mo><msup><mi>x</mi><mn>4</mn></msup><mo>=</mo><mn>1</mn><mo>/</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></math>. This term is <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>4860</mn><msup><mi>x</mi><mn>2</mn></msup></mfrac></math>.
+      </li>
+      <li>
+        When <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>r</mi><mo>=</mo><mn>5</mn></mrow></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mrow><mo>(</mo><mfrac><mn>3</mn><mi>x</mi></mfrac><mo>)</mo></mrow><mn>5</mn></msup><mo>=</mo><mfrac><mn>243</mn><msup><mi>x</mi><mn>5</mn></msup></mfrac></mrow></math>, because <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mn>3</mn><mn>5</mn></msup><mo>=</mo><mn>243</mn></mrow></math>.
+      </li>
+      <li>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo><mfrac linethickness="0"><mn>6</mn><mn>5</mn></mfrac><mo>)</mo>
+            <mo>(</mo><mn>2</mn><mi>x</mi><mo>)</mo>
+            <msup><mrow><mo>(</mo><mfrac><mn>3</mn><mi>x</mi></mfrac><mo>)</mo></mrow><mn>5</mn></msup>
+            <mo>=</mo>
+            <mn>6</mn><mo>⋅</mo><mn>2</mn><mi>x</mi><mo>⋅</mo><mfrac><mn>243</mn><msup><mi>x</mi><mn>5</mn></msup></mfrac>
+          </mrow>
+        </math>
+      </li>
+      <li>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mo>×</mo><mn>2</mn><mo>×</mo><mn>243</mn><mo>=</mo><mn>2916</mn></mrow></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>/</mo><msup><mi>x</mi><mn>5</mn></msup><mo>=</mo><mn>1</mn><mo>/</mo><msup><mi>x</mi><mn>4</mn></msup></mrow></math>. This term is <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>2916</mn><msup><mi>x</mi><mn>4</mn></msup></mfrac></math>.
+      </li>
+      <li>
+        When <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>r</mi><mo>=</mo><mn>6</mn></mrow></math>:
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo><mfrac linethickness="0"><mn>6</mn><mn>6</mn></mfrac><mo>)</mo>
+            <msup><mrow><mo>(</mo><mfrac><mn>3</mn><mi>x</mi></mfrac><mo>)</mo></mrow><mn>6</mn></msup>
+            <mo>=</mo>
+            <mfrac><msup><mn>3</mn><mn>6</mn></msup><msup><mi>x</mi><mn>6</mn></msup></mfrac>
+            <mo>=</mo>
+            <mfrac><mn>729</mn><msup><mi>x</mi><mn>6</mn></msup></mfrac>
+          </mrow>
+        </math>
+      </li>
+      <li>
+        Here <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mn>3</mn><mn>6</mn></msup><mo>=</mo><mn>243</mn><mo>×</mo><mn>3</mn><mo>=</mo><mn>729</mn></mrow></math>.
+      </li>
+      <li>
+        Write the seven terms in order:
+        <math display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <msup><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>+</mo><mfrac><mn>3</mn><mi>x</mi></mfrac><mo>)</mo></mrow><mn>6</mn></msup>
+            <mo>=</mo>
+            <mn>64</mn><msup><mi>x</mi><mn>6</mn></msup>
+            <mo>+</mo>
+            <mn>576</mn><msup><mi>x</mi><mn>4</mn></msup>
+            <mo>+</mo>
+            <mn>2160</mn><msup><mi>x</mi><mn>2</mn></msup>
+            <mo>+</mo>
+            <mn>4320</mn>
+            <mo>+</mo>
+            <mfrac><mn>4860</mn><msup><mi>x</mi><mn>2</mn></msup></mfrac>
+            <mo>+</mo>
+            <mfrac><mn>2916</mn><msup><mi>x</mi><mn>4</mn></msup></mfrac>
+            <mo>+</mo>
+            <mfrac><mn>729</mn><msup><mi>x</mi><mn>6</mn></msup></mfrac>
+          </mrow>
+        </math>
+      </li>
+      <li>
+        The powers of <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> are <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>x</mi><mn>6</mn></msup></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>x</mi><mn>4</mn></msup></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>x</mi><mn>2</mn></msup></math>, a constant term, <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><msup><mi>x</mi><mn>2</mn></msup></mfrac></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><msup><mi>x</mi><mn>4</mn></msup></mfrac></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><msup><mi>x</mi><mn>6</mn></msup></mfrac></math>.
+      </li>
+      <li>
+        The powers of <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> go down by 2 each time. This happens because one term has <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> and the other term has <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mi>x</mi></mfrac></math>.
+      </li>
+      <li>
+        When you move to the next term, you lose one factor of <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>, and you also divide by one more <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>. So the power of <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> goes down by 2.
+      </li>
+    </ul>
+  </section>
+
+  <section title="Practice">
+    <p>Answer all six questions. Show your method.</p>
+    <ul>
+      <li>Questions 1 to 3 are like the worked examples.</li>
+      <li>Questions 4 and 5 are harder.</li>
+      <li>Question 6 is an extension question. Do not expand every term.</li>
+    </ul>
+    <p>Before you write the final answer, check:</p>
+    <ul>
+      <li>There are <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></math> terms, unless the question asks for one term only.</li>
+      <li>The first term is the first part raised to the power <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi></math>.</li>
+      <li>The last term is the second part raised to the power <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi></math>.</li>
+      <li>In each term, the powers add to <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi></math>.</li>
+    </ul>
+
+    <ol class="questions">
+      <li>
+        <p>Expand <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo>)</mo></mrow><mn>5</mn></msup></math>.</p>
+        <ul class="model">
+          <li>
+            <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>n</mi><mo>=</mo><mn>5</mn></mrow></math>, so there are 6 terms. The row for power 5 is 1, 5, 10, 10, 5, 1.
+          </li>
+          <li>
+            The powers of 2 are <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mn>2</mn><mn>0</mn></msup><mo>=</mo><mn>1</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mn>2</mn><mn>1</mn></msup><mo>=</mo><mn>2</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mn>2</mn><mn>2</mn></msup><mo>=</mo><mn>4</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mn>2</mn><mn>3</mn></msup><mo>=</mo><mn>8</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mn>2</mn><mn>4</mn></msup><mo>=</mo><mn>16</mn></mrow></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mn>2</mn><mn>5</mn></msup><mo>=</mo><mn>32</mn></mrow></math>.
+          </li>
+          <li>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <msup><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo>)</mo></mrow><mn>5</mn></msup>
+                <mo>=</mo>
+                <msup><mi>x</mi><mn>5</mn></msup>
+                <mo>+</mo>
+                <mn>5</mn><mo>⋅</mo><msup><mi>x</mi><mn>4</mn></msup><mo>⋅</mo><mn>2</mn>
+                <mo>+</mo>
+                <mn>10</mn><mo>⋅</mo><msup><mi>x</mi><mn>3</mn></msup><mo>⋅</mo><mn>4</mn>
+                <mo>+</mo>
+                <mn>10</mn><mo>⋅</mo><msup><mi>x</mi><mn>2</mn></msup><mo>⋅</mo><mn>8</mn>
+                <mo>+</mo>
+                <mn>5</mn><mo>⋅</mo><mi>x</mi><mo>⋅</mo><mn>16</mn>
+                <mo>+</mo>
+                <mn>32</mn>
+              </mrow>
+            </math>
+          </li>
+          <li>
+            <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mo>×</mo><mn>2</mn><mo>=</mo><mn>10</mn></mrow></math>, so the second term is <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>10</mn><msup><mi>x</mi><mn>4</mn></msup></mrow></math>.
+          </li>
+          <li>
+            <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>10</mn><mo>×</mo><mn>4</mn><mo>=</mo><mn>40</mn></mrow></math>, so the third term is <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>40</mn><msup><mi>x</mi><mn>3</mn></msup></mrow></math>.
+          </li>
+          <li>
+            <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>10</mn><mo>×</mo><mn>8</mn><mo>=</mo><mn>80</mn></mrow></math>, so the fourth term is <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>80</mn><msup><mi>x</mi><mn>2</mn></msup></mrow></math>.
+          </li>
+          <li>
+            <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mo>×</mo><mn>16</mn><mo>=</mo><mn>80</mn></mrow></math>, so the fifth term is <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>80</mn><mi>x</mi></mrow></math>.
+          </li>
+          <li>
+            The last term is 32.
+          </li>
+          <li>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <msup><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo>)</mo></mrow><mn>5</mn></msup>
+                <mo>=</mo>
+                <msup><mi>x</mi><mn>5</mn></msup>
+                <mo>+</mo>
+                <mn>10</mn><msup><mi>x</mi><mn>4</mn></msup>
+                <mo>+</mo>
+                <mn>40</mn><msup><mi>x</mi><mn>3</mn></msup>
+                <mo>+</mo>
+                <mn>80</mn><msup><mi>x</mi><mn>2</mn></msup>
+                <mo>+</mo>
+                <mn>80</mn><mi>x</mi>
+                <mo>+</mo>
+                <mn>32</mn>
+              </mrow>
+            </math>
+          </li>
+        </ul>
+      </li>
+      <li>
+        <p>Expand <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>2</mn><mo>)</mo></mrow><mn>4</mn></msup></math>.</p>
+        <ul class="model">
+          <li>
+            <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>n</mi><mo>=</mo><mn>4</mn></mrow></math>, so there are 5 terms. The row for power 4 is 1, 4, 6, 4, 1.
+          </li>
+          <li>
+            <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mrow><mo>(</mo><mn>3</mn><mi>x</mi><mo>)</mo></mrow><mn>4</mn></msup><mo>=</mo><mn>81</mn><msup><mi>x</mi><mn>4</mn></msup></mrow></math>
+          </li>
+          <li>
+            <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mo>⋅</mo><msup><mrow><mo>(</mo><mn>3</mn><mi>x</mi><mo>)</mo></mrow><mn>3</mn></msup><mo>⋅</mo><mn>2</mn><mo>=</mo><mn>4</mn><mo>⋅</mo><mn>27</mn><msup><mi>x</mi><mn>3</mn></msup><mo>⋅</mo><mn>2</mn><mo>=</mo><mn>216</mn><msup><mi>x</mi><mn>3</mn></msup></mrow></math>
+          </li>
+          <li>
+            <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mo>⋅</mo><msup><mrow><mo>(</mo><mn>3</mn><mi>x</mi><mo>)</mo></mrow><mn>2</mn></msup><mo>⋅</mo><mn>4</mn><mo>=</mo><mn>6</mn><mo>⋅</mo><mn>9</mn><msup><mi>x</mi><mn>2</mn></msup><mo>⋅</mo><mn>4</mn><mo>=</mo><mn>216</mn><msup><mi>x</mi><mn>2</mn></msup></mrow></math>
+          </li>
+          <li>
+            <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mo>⋅</mo><mo>(</mo><mn>3</mn><mi>x</mi><mo>)</mo><mo>⋅</mo><mn>8</mn><mo>=</mo><mn>96</mn><mi>x</mi></mrow></math>
+          </li>
+          <li>
+            <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mn>2</mn><mn>4</mn></msup><mo>=</mo><mn>16</mn></mrow></math>
+          </li>
+          <li>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <msup><mrow><mo>(</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>2</mn><mo>)</mo></mrow><mn>4</mn></msup>
+                <mo>=</mo>
+                <mn>81</mn><msup><mi>x</mi><mn>4</mn></msup>
+                <mo>+</mo>
+                <mn>216</mn><msup><mi>x</mi><mn>3</mn></msup>
+                <mo>+</mo>
+                <mn>216</mn><msup><mi>x</mi><mn>2</mn></msup>
+                <mo>+</mo>
+                <mn>96</mn><mi>x</mi>
+                <mo>+</mo>
+                <mn>16</mn>
+              </mrow>
+            </math>
+          </li>
+        </ul>
+      </li>
+      <li>
+        <p>Expand <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>+</mo><mfrac><mn>1</mn><mi>x</mi></mfrac><mo>)</mo></mrow><mn>4</mn></msup></math>.</p>
+        <ul class="model">
+          <li>
+            <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>n</mi><mo>=</mo><mn>4</mn></mrow></math>, so there are 5 terms. The row for power 4 is 1, 4, 6, 4, 1.
+          </li>
+          <li>
+            <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>)</mo></mrow><mn>4</mn></msup><mo>=</mo><mn>16</mn><msup><mi>x</mi><mn>4</mn></msup></mrow></math>
+          </li>
+          <li>
+            <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mo>⋅</mo><msup><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>)</mo></mrow><mn>3</mn></msup><mo>⋅</mo><mfrac><mn>1</mn><mi>x</mi></mfrac><mo>=</mo><mn>4</mn><mo>⋅</mo><mn>8</mn><msup><mi>x</mi><mn>3</mn></msup><mo>⋅</mo><mfrac><mn>1</mn><mi>x</mi></mfrac><mo>=</mo><mn>32</mn><msup><mi>x</mi><mn>2</mn></msup></mrow></math>
+          </li>
+          <li>
+            <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mo>⋅</mo><msup><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>)</mo></mrow><mn>2</mn></msup><mo>⋅</mo><msup><mrow><mo>(</mo><mfrac><mn>1</mn><mi>x</mi></mfrac><mo>)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>6</mn><mo>⋅</mo><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>⋅</mo><mfrac><mn>1</mn><msup><mi>x</mi><mn>2</mn></msup></mfrac><mo>=</mo><mn>24</mn></mrow></math>
+          </li>
+          <li>
+            <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mo>⋅</mo><mo>(</mo><mn>2</mn><mi>x</mi><mo>)</mo><mo>⋅</mo><msup><mrow><mo>(</mo><mfrac><mn>1</mn><mi>x</mi></mfrac><mo>)</mo></mrow><mn>3</mn></msup><mo>=</mo><mn>4</mn><mo>⋅</mo><mn>2</mn><mi>x</mi><mo>⋅</mo><mfrac><mn>1</mn><msup><mi>x</mi><mn>3</mn></msup></mfrac><mo>=</mo><mfrac><mn>8</mn><msup><mi>x</mi><mn>2</mn></msup></mfrac></mrow></math>
+          </li>
+          <li>
+            <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mrow><mo>(</mo><mfrac><mn>1</mn><mi>x</mi></mfrac><mo>)</mo></mrow><mn>4</mn></msup><mo>=</mo><mfrac><mn>1</mn><msup><mi>x</mi><mn>4</mn></msup></mfrac></mrow></math>
+          </li>
+          <li>
+            The powers of <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> go down by 2 each time, because one term has <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> and the other term has <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mi>x</mi></mfrac></math>.
+          </li>
+          <li>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <msup><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>+</mo><mfrac><mn>1</mn><mi>x</mi></mfrac><mo>)</mo></mrow><mn>4</mn></msup>
+                <mo>=</mo>
+                <mn>16</mn><msup><mi>x</mi><mn>4</mn></msup>
+                <mo>+</mo>
+                <mn>32</mn><msup><mi>x</mi><mn>2</mn></msup>
+                <mo>+</mo>
+                <mn>24</mn>
+                <mo>+</mo>
+                <mfrac><mn>8</mn><msup><mi>x</mi><mn>2</mn></msup></mfrac>
+                <mo>+</mo>
+                <mfrac><mn>1</mn><msup><mi>x</mi><mn>4</mn></msup></mfrac>
+              </mrow>
+            </math>
+          </li>
+        </ul>
+      </li>
+      <li>
+        <p>Expand <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><mn>1</mn><mo>-</mo><mn>2</mn><mi>x</mi><mo>)</mo></mrow><mn>5</mn></msup></math>.</p>
+        <ul class="model">
+          <li>
+            Write the second term as negative: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mrow><mo>(</mo><mn>1</mn><mo>-</mo><mn>2</mn><mi>x</mi><mo>)</mo></mrow><mn>5</mn></msup><mo>=</mo><msup><mrow><mo>(</mo><mn>1</mn><mo>+</mo><mo>(</mo><mo>-</mo><mn>2</mn><mi>x</mi><mo>)</mo><mo>)</mo></mrow><mn>5</mn></msup></mrow></math>.
+          </li>
+          <li>
+            The row for power 5 is 1, 5, 10, 10, 5, 1. The signs alternate: +, −, +, −, +, −.
+          </li>
+          <li>
+            <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mi>x</mi><mo>)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mi>x</mi><mo>)</mo></mrow><mn>3</mn></msup><mo>=</mo><mo>-</mo><mn>8</mn><msup><mi>x</mi><mn>3</mn></msup></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mi>x</mi><mo>)</mo></mrow><mn>4</mn></msup><mo>=</mo><mn>16</mn><msup><mi>x</mi><mn>4</mn></msup></mrow></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mi>x</mi><mo>)</mo></mrow><mn>5</mn></msup><mo>=</mo><mo>-</mo><mn>32</mn><msup><mi>x</mi><mn>5</mn></msup></mrow></math>.
+          </li>
+          <li>
+            The first term is <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mn>1</mn><mn>5</mn></msup><mo>=</mo><mn>1</mn></mrow></math>.
+          </li>
+          <li>
+            <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mo>⋅</mo><mo>(</mo><mo>-</mo><mn>2</mn><mi>x</mi><mo>)</mo><mo>=</mo><mo>-</mo><mn>10</mn><mi>x</mi></mrow></math>
+          </li>
+          <li>
+            <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>10</mn><mo>⋅</mo><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>40</mn><msup><mi>x</mi><mn>2</mn></msup></mrow></math>
+          </li>
+          <li>
+            <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>10</mn><mo>⋅</mo><mo>(</mo><mo>-</mo><mn>8</mn><msup><mi>x</mi><mn>3</mn></msup><mo>)</mo><mo>=</mo><mo>-</mo><mn>80</mn><msup><mi>x</mi><mn>3</mn></msup></mrow></math>
+          </li>
+          <li>
+            <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mo>⋅</mo><mn>16</mn><msup><mi>x</mi><mn>4</mn></msup><mo>=</mo><mn>80</mn><msup><mi>x</mi><mn>4</mn></msup></mrow></math>
+          </li>
+          <li>
+            The last term is <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>32</mn><msup><mi>x</mi><mn>5</mn></msup></mrow></math>.
+          </li>
+          <li>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <msup><mrow><mo>(</mo><mn>1</mn><mo>-</mo><mn>2</mn><mi>x</mi><mo>)</mo></mrow><mn>5</mn></msup>
+                <mo>=</mo>
+                <mn>1</mn>
+                <mo>-</mo>
+                <mn>10</mn><mi>x</mi>
+                <mo>+</mo>
+                <mn>40</mn><msup><mi>x</mi><mn>2</mn></msup>
+                <mo>-</mo>
+                <mn>80</mn><msup><mi>x</mi><mn>3</mn></msup>
+                <mo>+</mo>
+                <mn>80</mn><msup><mi>x</mi><mn>4</mn></msup>
+                <mo>-</mo>
+                <mn>32</mn><msup><mi>x</mi><mn>5</mn></msup>
+              </mrow>
+            </math>
+          </li>
+        </ul>
+      </li>
+      <li>
+        <p>Expand <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mfrac><mn>1</mn><mi>x</mi></mfrac><mo>)</mo></mrow><mn>4</mn></msup></math>.</p>
+        <ul class="model">
+          <li>
+            <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>n</mi><mo>=</mo><mn>4</mn></mrow></math>, so there are 5 terms. The row for power 4 is 1, 4, 6, 4, 1.
+          </li>
+          <li>
+            <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mrow><mo>(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>)</mo></mrow><mn>4</mn></msup><mo>=</mo><msup><mi>x</mi><mn>8</mn></msup></mrow></math>
+          </li>
+          <li>
+            <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mo>⋅</mo><msup><mrow><mo>(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>)</mo></mrow><mn>3</mn></msup><mo>⋅</mo><mfrac><mn>1</mn><mi>x</mi></mfrac><mo>=</mo><mn>4</mn><mo>⋅</mo><msup><mi>x</mi><mn>6</mn></msup><mo>⋅</mo><mfrac><mn>1</mn><mi>x</mi></mfrac><mo>=</mo><mfrac><mrow><mn>4</mn><msup><mi>x</mi><mn>6</mn></msup></mrow><mi>x</mi></mfrac><mo>=</mo><mn>4</mn><msup><mi>x</mi><mn>5</mn></msup></mrow></math>
+          </li>
+          <li>
+            <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mo>⋅</mo><msup><mrow><mo>(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>)</mo></mrow><mn>2</mn></msup><mo>⋅</mo><msup><mrow><mo>(</mo><mfrac><mn>1</mn><mi>x</mi></mfrac><mo>)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>6</mn><mo>⋅</mo><msup><mi>x</mi><mn>4</mn></msup><mo>⋅</mo><mfrac><mn>1</mn><msup><mi>x</mi><mn>2</mn></msup></mfrac><mo>=</mo><mfrac><mrow><mn>6</mn><msup><mi>x</mi><mn>4</mn></msup></mrow><msup><mi>x</mi><mn>2</mn></msup></mfrac><mo>=</mo><mn>6</mn><msup><mi>x</mi><mn>2</mn></msup></mrow></math>
+          </li>
+          <li>
+            <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mo>⋅</mo><msup><mi>x</mi><mn>2</mn></msup><mo>⋅</mo><msup><mrow><mo>(</mo><mfrac><mn>1</mn><mi>x</mi></mfrac><mo>)</mo></mrow><mn>3</mn></msup><mo>=</mo><mn>4</mn><mo>⋅</mo><msup><mi>x</mi><mn>2</mn></msup><mo>⋅</mo><mfrac><mn>1</mn><msup><mi>x</mi><mn>3</mn></msup></mfrac><mo>=</mo><mfrac><mrow><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><msup><mi>x</mi><mn>3</mn></msup></mfrac><mo>=</mo><mfrac><mn>4</mn><mi>x</mi></mfrac></mrow></math>
+          </li>
+          <li>
+            <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mrow><mo>(</mo><mfrac><mn>1</mn><mi>x</mi></mfrac><mo>)</mo></mrow><mn>4</mn></msup><mo>=</mo><mfrac><mn>1</mn><msup><mi>x</mi><mn>4</mn></msup></mfrac></mrow></math>
+          </li>
+          <li>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <msup><mrow><mo>(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mfrac><mn>1</mn><mi>x</mi></mfrac><mo>)</mo></mrow><mn>4</mn></msup>
+                <mo>=</mo>
+                <msup><mi>x</mi><mn>8</mn></msup>
+                <mo>+</mo>
+                <mn>4</mn><msup><mi>x</mi><mn>5</mn></msup>
+                <mo>+</mo>
+                <mn>6</mn><msup><mi>x</mi><mn>2</mn></msup>
+                <mo>+</mo>
+                <mfrac><mn>4</mn><mi>x</mi></mfrac>
+                <mo>+</mo>
+                <mfrac><mn>1</mn><msup><mi>x</mi><mn>4</mn></msup></mfrac>
+              </mrow>
+            </math>
+          </li>
+        </ul>
+      </li>
+      <li>
+        <p>Extension: Find the term that does not contain <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> (the constant term) in the expansion of <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mfrac><mn>1</mn><mi>x</mi></mfrac><mo>)</mo></mrow><mn>6</mn></msup></math>. Do not expand every term. Explain which value of <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>r</mi></math> gives a constant term. Then calculate that term only.</p>
+        <ul class="model">
+          <li>
+            Do not expand every term. Look at the power of <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> in one term.
+          </li>
+          <li>
+            Let <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>r</mi></math> be the power of <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mi>x</mi></mfrac></math>. Then <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup></mrow></math> has power <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mo>-</mo><mi>r</mi></mrow></math>. Here <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>r</mi></math> is a whole number from 0 to 6.
+          </li>
+          <li>
+            The term is
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mo>(</mo>
+                <mfrac linethickness="0"><mn>6</mn><mi>r</mi></mfrac>
+                <mo>)</mo>
+                <msup><mrow><mo>(</mo><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>)</mo></mrow><mrow><mn>6</mn><mo>-</mo><mi>r</mi></mrow></msup>
+                <msup><mrow><mo>(</mo><mfrac><mn>1</mn><mi>x</mi></mfrac><mo>)</mo></mrow><mi>r</mi></msup>
+              </mrow>
+            </math>.
+          </li>
+          <li>
+            <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mrow><mo>(</mo><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>)</mo></mrow><mrow><mn>6</mn><mo>-</mo><mi>r</mi></mrow></msup><mo>=</mo><msup><mn>2</mn><mrow><mn>6</mn><mo>-</mo><mi>r</mi></mrow></msup><msup><mi>x</mi><mrow><mn>2</mn><mo>(</mo><mn>6</mn><mo>-</mo><mi>r</mi><mo>)</mo></mrow></msup></mrow></math>
+          </li>
+          <li>
+            The power of <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> from <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>)</mo></mrow><mrow><mn>6</mn><mo>-</mo><mi>r</mi></mrow></msup></math> is <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>(</mo><mn>6</mn><mo>-</mo><mi>r</mi><mo>)</mo><mo>=</mo><mn>12</mn><mo>-</mo><mn>2</mn><mi>r</mi></mrow></math>.
+          </li>
+          <li>
+            <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><mfrac><mn>1</mn><mi>x</mi></mfrac><mo>)</mo></mrow><mi>r</mi></msup></math> means we divide by <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>x</mi><mi>r</mi></msup></math>, so we subtract <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>r</mi></math> from the power of <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>.
+          </li>
+          <li>
+            The total power of <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> is <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12</mn><mo>-</mo><mn>2</mn><mi>r</mi><mo>-</mo><mi>r</mi><mo>=</mo><mn>12</mn><mo>-</mo><mn>3</mn><mi>r</mi></mrow></math>.
+          </li>
+          <li>
+            So the term is
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mo>(</mo>
+                <mfrac linethickness="0"><mn>6</mn><mi>r</mi></mfrac>
+                <mo>)</mo>
+                <msup><mn>2</mn><mrow><mn>6</mn><mo>-</mo><mi>r</mi></mrow></msup>
+                <msup><mi>x</mi><mrow><mn>12</mn><mo>-</mo><mn>3</mn><mi>r</mi></mrow></msup>
+              </mrow>
+            </math>.
+          </li>
+          <li>
+            The term does not contain <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> when the power of <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> is 0.
+          </li>
+          <li>
+            <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12</mn><mo>-</mo><mn>3</mn><mi>r</mi><mo>=</mo><mn>0</mn></mrow></math>, so <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mi>r</mi><mo>=</mo><mn>12</mn></mrow></math>, so <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>r</mi><mo>=</mo><mn>4</mn></mrow></math>.
+          </li>
+          <li>
+            <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>r</mi><mo>=</mo><mn>4</mn></mrow></math> is between 0 and 6, so this term is in the expansion.
+          </li>
+          <li>
+            The constant term is
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mo>(</mo>
+                <mfrac linethickness="0"><mn>6</mn><mn>4</mn></mfrac>
+                <mo>)</mo>
+                <msup><mn>2</mn><mrow><mn>6</mn><mo>-</mo><mn>4</mn></mrow></msup>
+                <mo>=</mo>
+                <mo>(</mo>
+                <mfrac linethickness="0"><mn>6</mn><mn>4</mn></mfrac>
+                <mo>)</mo>
+                <msup><mn>2</mn><mn>2</mn></msup>
+              </mrow>
+            </math>.
+          </li>
+          <li>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mo>(</mo>
+                <mfrac linethickness="0"><mn>6</mn><mn>4</mn></mfrac>
+                <mo>)</mo>
+                <mo>=</mo>
+                <mfrac>
+                  <mrow><mn>6</mn><mo>×</mo><mn>5</mn></mrow>
+                  <mrow><mn>2</mn><mo>×</mo><mn>1</mn></mrow>
+                </mfrac>
+                <mo>=</mo>
+                <mn>15</mn>
+              </mrow>
+            </math>
+            because the other factors in 6! and 4! cancel. This also matches the row for power 6: the number for <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>r</mi><mo>=</mo><mn>4</mn></mrow></math> is 15.
+          </li>
+          <li>
+            <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mn>2</mn><mn>2</mn></msup><mo>=</mo><mn>4</mn></mrow></math>, so the term is <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>15</mn><mo>×</mo><mn>4</mn><mo>=</mo><mn>60</mn></mrow></math>.
+          </li>
+          <li>
+            Check the power: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mrow><mo>(</mo><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>4</mn><msup><mi>x</mi><mn>4</mn></msup></mrow></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mrow><mo>(</mo><mfrac><mn>1</mn><mi>x</mi></mfrac><mo>)</mo></mrow><mn>4</mn></msup><mo>=</mo><mfrac><mn>1</mn><msup><mi>x</mi><mn>4</mn></msup></mfrac></mrow></math>. Then <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi>x</mi><mn>4</mn></msup><mo>/</mo><msup><mi>x</mi><mn>4</mn></msup><mo>=</mo><mn>1</mn></mrow></math>, so there is no <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> left.
+          </li>
+          <li>
+            The constant term is 60.
+          </li>
+        </ul>
+      </li>
+    </ol>
+  </section>
+</div>
+
+    </main>
+    <div id="global-menu"></div>
+
+    </body>
+</html>

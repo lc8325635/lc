@@ -1,0 +1,141 @@
+{
+    "questions": [
+        {
+            "type": "crossword",
+            "width": 18,
+            "height": 14,
+            "across": [
+                {
+                    "x": 6,
+                    "y": 9,
+                    "ordinal": 10,
+                    "length": 4,
+                    "clue": "A functionally complete logic gate.",
+                    "check": "3be5b8730412d64c809e4d73ce34649f"
+                },
+                {
+                    "x": 0,
+                    "y": 9,
+                    "ordinal": 9,
+                    "length": 5,
+                    "clue": "The units used to measure frequency.",
+                    "check": "c68e2571811124f759bb7bdf050a9814"
+                },
+                {
+                    "x": 11,
+                    "y": 8,
+                    "ordinal": 7,
+                    "length": 7,
+                    "clue": "The location of data in primary storage.",
+                    "check": "2664f03ac6b8bb9eee4287720e407db3"
+                },
+                {
+                    "x": 1,
+                    "y": 3,
+                    "ordinal": 4,
+                    "length": 8,
+                    "clue": "The letter 'E' in RLE.",
+                    "check": "0030ec33a90f5cba53b26354f131d1fd"
+                },
+                {
+                    "x": 0,
+                    "y": 1,
+                    "ordinal": 2,
+                    "length": 9,
+                    "clue": "An error caused by interference between two wires which are close together.",
+                    "check": "cb216c201aa874762ae94aaf2270fb8a"
+                },
+                {
+                    "x": 3,
+                    "y": 6,
+                    "ordinal": 6,
+                    "length": 11,
+                    "clue": "Proof of authenticity used by a server.",
+                    "check": "ad1694fa18786504d416601fa3e96d01"
+                }
+            ],
+            "down": [
+                {
+                    "x": 13,
+                    "y": 2,
+                    "ordinal": 3,
+                    "length": 5,
+                    "clue": "Fast memory inside the CPU which stores recently used data.",
+                    "check": "08e1be4b785493d9fc2ae52c5ba9ab2e"
+                },
+                {
+                    "x": 13,
+                    "y": 8,
+                    "ordinal": 8,
+                    "length": 6,
+                    "clue": "A connection which allows data to be sent in both directions.",
+                    "check": "62b72bbfb89ad2b44adc3ff512e93d5e"
+                },
+                {
+                    "x": 3,
+                    "y": 6,
+                    "ordinal": 6,
+                    "length": 7,
+                    "clue": "A CPU bus which carries the clock signal.",
+                    "check": "c861cd34025f9002df5912d623326130"
+                },
+                {
+                    "x": 11,
+                    "y": 5,
+                    "ordinal": 5,
+                    "length": 8,
+                    "clue": "A connection type which is fast over short distances.",
+                    "check": "df13a99b035d6f0bce4f44ab18eec8eb"
+                },
+                {
+                    "x": 6,
+                    "y": 0,
+                    "ordinal": 1,
+                    "length": 10,
+                    "clue": "Checking that input data satisfies a rule.",
+                    "check": "96ad5e23faa67c0157a05e5237f857fc"
+                }
+            ]
+        },
+        {
+            "type": "wordsearch",
+            "size": 17,
+            "rows": [
+                "JXBHGRZROMJWSQHLS",
+                "GFYNPGXIZRUMIADID",
+                "OPVGTCCXAYYWFMNVP",
+                "HRDASVKVCRJJDBRAY",
+                "ZHNIPSRYCUDUIKIUL",
+                "NCHUQUJLUJLGDMCLT",
+                "UIQKNUKEMRYSSCECU",
+                "LXJTYNGYUFWGAFCKR",
+                "PHFDLJODLAJZETVTW",
+                "PJSERVERAIRTXXIVX",
+                "LKUZDOWXTIJWPVVGH",
+                "ABNDSMWPODJFCXCVG",
+                "QEJILEYWRLGUEDOGM",
+                "WJZLHPROINATIQRSJ",
+                "FHXXVLAILGGAXNEOL",
+                "MWCJBWUUAQFZMAESN",
+                "HBHLFYYLELMQTVNPG"
+            ],
+            "entries": {
+                "SERIAL": "A connection which sends data one bit at a time on a single wire.",
+                "SERVER": "A computer which responds to requests on a network.",
+                "ACCUMULATOR": "A register in the CPU which stores the most recent calculation result.",
+                "CORE": "A unit in the CPU which can independently execute a program.",
+                "ROM": "A type of primary storage which is non-volatile."
+            }
+        },
+        {
+            "type": "mc",
+            "q": "Which of the following would not make the CPU run faster?",
+            "a": [
+                "Having more RAM",
+                "Having more cores",
+                "Having more cache",
+                "Having a higher clockspeed"
+            ]
+        }
+    ]
+}

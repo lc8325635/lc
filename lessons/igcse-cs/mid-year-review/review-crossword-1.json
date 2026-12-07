@@ -1,0 +1,21 @@
+{
+    "questions" : [
+        {
+            "type" : "crossword",
+            "clues" : {
+                "DUPLEX" : "A connection which allows data to be sent in both directions.",
+                "VALIDATION" : "Checking that input data satisfies a rule.",
+                "HERTZ" : "The units used to measure frequency.",
+                "CONTROL" : "A CPU bus which carries the clock signal.",
+                "ADDRESS" : "The location of data in primary storage.", 
+                "CACHE" : "Fast memory inside the CPU which stores recently used data.",
+                "ISA" : "The set of instructions which are understood by a particular CPU.",
+                "CROSSTALK" : "An error caused by interference between two wires which are close together.",
+                "PARALLEL" : "A connection type which is fast over short distances.",
+                "ENCODING" : "The letter 'E' in RLE.",
+                "NAND" : "A functionally complete logic gate.",
+                "CERTIFICATE" : "Proof of authenticity used by a server."
+            }
+        }
+    ]
+}

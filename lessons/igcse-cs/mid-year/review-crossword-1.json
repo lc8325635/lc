@@ -1,0 +1,41 @@
+{
+    "questions" : [
+        {
+            "type" : "crossword",
+            "clues" : {
+                "DUPLEX" : "A connection which allows data to be sent in both directions.",
+                "VALIDATION" : "Checking that input data satisfies a rule.",
+                "HERTZ" : "The units used to measure frequency.",
+                "CONTROL" : "A CPU bus which carries the clock signal.",
+                "ADDRESS" : "The location of data in primary storage.", 
+                "CACHE" : "Fast memory inside the CPU which stores recently used data.",
+                "ISA" : "The set of instructions which are understood by a particular CPU.",
+                "CROSSTALK" : "An error caused by interference between two wires which are close together.",
+                "PARALLEL" : "A connection type which is fast over short distances.",
+                "ENCODING" : "The letter 'E' in RLE.",
+                "NAND" : "A functionally complete logic gate.",
+                "CERTIFICATE" : "Proof of authenticity used by a server."
+            }
+        },
+        {
+            "type" : "wordsearch",
+            "clues" : {
+                "SERIAL" : "A connection which sends data one bit at a time on a single wire.",
+                "SERVER" : "A computer which responds to requests on a network.",
+                "ACCUMULATOR" : "A register in the CPU which stores the most recent calculation result.",
+                "CORE" : "A unit in the CPU which can independently execute a program.",
+                "ROM" : "A type of primary storage which is non-volatile."
+            }
+        },
+        {
+            "type" : "mc",
+            "q" : "Which of the following would not make the CPU run faster?",
+            "a" : [
+                "Having more RAM",
+                "Having more cores",
+                "Having more cache",
+                "Having a higher clockspeed" 
+            ]
+        }
+    ]
+}
