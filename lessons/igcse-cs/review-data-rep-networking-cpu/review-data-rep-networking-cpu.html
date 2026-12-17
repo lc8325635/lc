@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="color-scheme" content="light dark">
+
+        <title>IGCSE CS Review: Data Representation, Networking and CPU Architecture</title>
+
+        <link rel="stylesheet" href="/lc/libs/picocss/pico.conditional.yellow.css" />
+        <link rel="stylesheet" href="/lc/css/base.css?v=0" />
+
+        <script>
+            window.lc = {"files": {}, "title": "IGCSE CS Review: Data Representation, Networking and CPU Architecture"}
+        </script>
+        <script src="/lc/artifacts/B5XUKUQU.js" type="module"></script>
+        
+    
+    <link rel="icon" type="image/png" href="/lc/lessons/img/logo.png" />
+
+    
+
+    </head>
+    <body>
+        
+    <header class="container">
+        <nav id="title-nav" class="not-printed">
+            
+    <div class="pico">
+        <img src="/lc/lessons/img/logo.png" />
+        <a href="/lc/lessons/">
+            DHHQ Maths &amp; CS
+        </a>
+    </div>
+    <div>
+        <strong>IGCSE CS Review: Data Representation, Networking and CPU Architecture</strong>
+    </div>
+
+        </nav>
+    </header>
+    <main id="centre-column" class="container">
+        
+<div class="handout hidden">
+<h1>IGCSE Computer Science: Units 1-3 Review</h1>
+
+<section title="Introduction">
+<p>This lesson reviews three topics: <b>data representation</b>, <b>networking</b> and <b>CPU architecture</b>.</p>
+<p>Read the quick recap below, then try the quiz.</p>
+<p>The quiz has a word search, ten multiple-choice questions and a matchbox puzzle.</p>
+</section>
+
+<section title="Data representation">
+<ul>
+<li><b>Binary</b> is base 2. <b>Denary</b> is base 10. <b>Hexadecimal</b> is base 16.</li>
+<li>One hexadecimal digit represents four binary bits (a nibble).</li>
+<li>In binary addition: 0 + 0 = 0, 0 + 1 = 1 and 1 + 1 = 10 (one carry).</li>
+<li>A logical <b>shift left</b> multiplies by 2. A <b>shift right</b> divides by 2.</li>
+<li><b>ASCII</b> uses 7 bits per character. <b>Unicode</b> can represent characters from many languages.</li>
+<li>Image file size = resolution (width x height) x colour depth.</li>
+<li>Sound: <b>sample rate</b> = samples per second. <b>Sample resolution</b> = bits per sample.</li>
+<li><b>Lossless</b> compression (e.g. RLE) keeps all of the data. <b>Lossy</b> compression (e.g. JPEG) loses some data.</li>
+</ul>
+</section>
+
+<section title="Networking">
+<ul>
+<li><b>Serial</b> transmission sends one bit at a time along one wire. <b>Parallel</b> sends several bits at once.</li>
+<li><b>Simplex</b> is one direction only. <b>Half-duplex</b> is both directions but not at the same time. <b>Full-duplex</b> is both directions at once.</li>
+<li>Data is split into <b>packets</b>. Each packet has a <b>header</b> and a <b>payload</b>.</li>
+<li><b>Packet switching</b> lets packets take different routes and then be reassembled.</li>
+<li>A <b>router</b> forwards packets between networks. A <b>switch</b> forwards data within one network.</li>
+<li>An <b>IP address</b> is given to a device on a network. A <b>MAC address</b> is fixed in the NIC.</li>
+<li><b>Protocols</b> are sets of rules, e.g. HTTPS, FTP, SMTP, POP, IMAP and DNS.</li>
+<li>Errors can be detected with <b>parity checks</b> and <b>checksums</b>. <b>ARQ</b> retransmits damaged data.</li>
+</ul>
+</section>
+
+<section title="Connections: transmission errors">
+<ul>
+<li><b>Skew</b>: bits arrive at different times because the parallel wires have different lengths.</li>
+<li><b>Crosstalk</b>: a signal on one wire is picked up by an adjacent wire.</li>
+<li><b>Interference</b>: unwanted electrical noise that can corrupt a signal.</li>
+<li><b>Timeout</b>: a device stops waiting for a reply and resends the data.</li>
+<li><b>ARQ</b>: Automatic Repeat reQuest - the sender resends data that is not acknowledged.</li>
+</ul>
+</section>
+
+<section title="CPU architecture">
+<ul>
+<li>The <b>von Neumann</b> model: CPU, memory, input and output, connected by buses.</li>
+<li>The <b>fetch-decode-execute</b> cycle repeats for every instruction.</li>
+<li>Registers: <b>PC</b> (address of next instruction), <b>MAR</b> (address being used), <b>MDR</b> (data), <b>CIR</b> (current instruction), <b>ACC</b> (result).</li>
+<li>The <b>ALU</b> does arithmetic and logic. The <b>control unit</b> decodes and controls. The <b>clock</b> sends timing pulses.</li>
+<li>Buses: <b>address</b> (which location), <b>data</b> (the data), <b>control</b> (control signals).</li>
+<li>Performance: faster <b>clock speed</b>, more <b>cores</b>, a larger <b>cache</b> and a wider word length.</li>
+</ul>
+</section>
+
+</div>
+
+<div class="applet hidden">{
+  "questions": [
+    {
+      "type": "wordsearch",
+      "size": 17,
+      "rows": [
+        "NKHUWTDBIDNYAKDDQ",
+        "XYQBYEGJTRFQJKOCK",
+        "UMASCIIZNZEDONXHD",
+        "HGHBXTPKRXOGQWOZC",
+        "PAFXIZQIKOJMISJEG",
+        "CNCVPNMPXGUEMSODM",
+        "MZBCGRAQREKTYWTFJ",
+        "LQOMUUNRXOLAERWEW",
+        "XMCCAMLFYHTQGRXSR",
+        "EGQAQIUXKKYONGQBX",
+        "RRCCULGLBOGJCFREN",
+        "FUWHPNJPAIFPUOIZB",
+        "VUKEAMIGFTFOFKLTY",
+        "UHDZCEJCIOOUBLKZD",
+        "FBHFKSYNOCMRWFQER",
+        "BZHNEYSQKDCLKOSBQ",
+        "SBQVTFMYEOEYRGDCN"
+      ],
+      "entries": [
+        {
+          "answer": "99dbc78e81cf9fdef2a095cc9fbb075137a425b965d4b826eb1e37e1b135093ac7226a6e40ed712840d462d4",
+          "clue": "The number system that uses only the digits 0 and 1."
+        },
+        {
+          "answer": "4d0ca7f42d6e420bc28b0226f7d82d5a9454f1e73d870de8",
+          "clue": "A 7-bit character set used to represent text."
+        },
+        {
+          "answer": "b2e2f6bf154d4104a2eefdd9756c5efa35cd7c97af28e2831252a2ce",
+          "clue": "The smallest element of a bitmap image."
+        },
+        {
+          "answer": "96c383cd84cdf6b5551adb9ff3b66440a82b5cf978bf913058aaab96a9d3038764b1e2e7a3d1206ede102b584e71",
+          "clue": "A character set that covers the languages of the world."
+        },
+        {
+          "answer": "6535fabb4201eea5ade82d79c7e363fc21b6addf60ab66d98ed1ff46862ce7053ff5cfc4f9bdb7fd01",
+          "clue": "A small unit of data that travels across a network."
+        },
+        {
+          "answer": "82d2194b470896c2d39cbaf9e4ab2b67634789fc9f39662089b842f6821aeb3978c0466c236a",
+          "clue": "A set of rules for communication between devices."
+        },
+        {
+          "answer": "3d6fb3fcf4a15d093f7a580ad2f66a616a331d4088dda67739b6",
+          "clue": "A device that forwards data packets between networks."
+        },
+        {
+          "answer": "e5b75e1bfbbc7b32114255019edb5507e9cddce68d44dfbefe0cc4b8b3f41d882b9e711d472123cba0c8e0a4f0",
+          "clue": "A small, fast storage location inside the CPU."
+        },
+        {
+          "answer": "80c3115095d6dd95591c4b6fc9953b0f144093291942662d3e2acb4df90f1fa174f22ecbca9b31efe5a0",
+          "clue": "Fast memory inside the CPU that stores frequently used data."
+        },
+        {
+          "answer": "e8a90b4891d297c25815edb82e62f2b31b4f1758f3a192b630ff5c0b5616e10878f66ddd578df68680a93f3b989ae5c1aaeb97a15b87",
+          "clue": "A register that stores the result of a calculation."
+        }
+      ]
+    },
+    {
+      "type": "mc",
+      "q": "What is the binary number 1111 in hexadecimal?",
+      "a": [
+        "A",
+        "E",
+        "F",
+        "D"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mc",
+      "q": "What happens to a binary number when it is shifted left by one place?",
+      "a": [
+        "It is increased by 2",
+        "It is converted to denary",
+        "It is divided by 2",
+        "It is multiplied by 2"
+      ],
+      "answer": 3
+    },
+    {
+      "type": "mc",
+      "q": "The number of bits used to store the colour of one pixel is called the:",
+      "a": [
+        "sample rate",
+        "resolution",
+        "aspect ratio",
+        "colour depth"
+      ],
+      "answer": 3
+    },
+    {
+      "type": "mc",
+      "q": "Which of these is a lossless compression method?",
+      "a": [
+        "MPEG",
+        "Run-length encoding",
+        "JPEG",
+        "MP3"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mc",
+      "q": "Which protocol does a web browser use to request a web page?",
+      "a": [
+        "SMTP",
+        "IMAP",
+        "HTTPS",
+        "FTP"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mc",
+      "q": "Which device forwards data packets between different networks?",
+      "a": [
+        "Switch",
+        "Hub",
+        "Repeater",
+        "Router"
+      ],
+      "answer": 3
+    },
+    {
+      "type": "mc",
+      "q": "Which type of transmission allows data to be sent in both directions at the same time?",
+      "a": [
+        "Simplex",
+        "Full-duplex",
+        "Half-duplex",
+        "Parallel"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mc",
+      "q": "In which order does the CPU process an instruction?",
+      "a": [
+        "Fetch, execute, decode",
+        "Execute, fetch, decode",
+        "Decode, fetch, execute",
+        "Fetch, decode, execute"
+      ],
+      "answer": 3
+    },
+    {
+      "type": "mc",
+      "q": "Which register stores the address of the next instruction to be fetched?",
+      "a": [
+        "Program counter (PC)",
+        "Memory data register (MDR)",
+        "Current instruction register (CIR)",
+        "Memory address register (MAR)"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mc",
+      "q": "Which part of the CPU carries out arithmetic and logic operations?",
+      "a": [
+        "Cache",
+        "Control unit (CU)",
+        "Arithmetic logic unit (ALU)",
+        "Clock"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "matchbox",
+      "words": [
+        "skew",
+        "crosstalk",
+        "interference",
+        "timeout",
+        "ARQ"
+      ],
+      "definitions": [
+        "Unwanted electrical noise picked up by a wire, which can corrupt the data.",
+        "When bits in a byte arrive at different times because the parallel wires are not the same length.",
+        "A set waiting time. If no acknowledgement arrives before it ends, the data is resent.",
+        "When a signal on one wire is picked up by an adjacent wire, corrupting the data.",
+        "Automatic Repeat reQuest: the receiver acknowledges data, and the sender resends any data not received correctly."
+      ],
+      "answer": "0a3b6844d4e75a761222e2ce95a7f1dda195ba9e317cce158811666b747d",
+      "turns": 15
+    }
+  ],
+  "src": "/js/applets/quiz"
+}</div>
+
+    </main>
+    <div id="global-menu"></div>
+
+    </body>
+</html>

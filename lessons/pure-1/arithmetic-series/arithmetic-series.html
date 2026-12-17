@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="color-scheme" content="light dark">
+
+        <title>Arithmetic Series</title>
+
+        <link rel="stylesheet" href="/lc/libs/picocss/pico.conditional.yellow.css" />
+        <link rel="stylesheet" href="/lc/css/base.css?v=0" />
+
+        <script>
+            window.lc = {"files": {}}
+        </script>
+        <script src="/lc/artifacts/B5XUKUQU.js" type="module"></script>
+        
+    
+    <link rel="icon" type="image/png" href="/lc/lessons/img/logo.png" />
+
+    
+
+    </head>
+    <body>
+        
+    <header class="container">
+        <nav id="title-nav" class="not-printed">
+            
+    <div class="pico">
+        <img src="/lc/lessons/img/logo.png" />
+        <a href="/lc/lessons/">
+            DHHQ Maths &amp; CS
+        </a>
+    </div>
+    <div>
+        <strong>Arithmetic Series</strong>
+    </div>
+
+        </nav>
+    </header>
+    <main id="centre-column" class="container">
+        
+<div class="handout hidden">
+<h1>Arithmetic Sequences and Series</h1>
+
+<section title="Introduction">
+<p>An <b>arithmetic sequence</b> is a list of numbers where each term increases by a constant amount.</p>
+<p>This constant amount is called the <b>common difference</b>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>d</mi></math>.</p>
+<p>The first term is called <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>a</mi></math>.</p>
+<p>The formula for the <b>n-th term</b> is:</p>
+<div class="textbox model">
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+<msub><mi>u</mi><mi>n</mi></msub>
+<mo>=</mo>
+<mi>a</mi>
+<mo>+</mo>
+<mo>(</mo>
+<mi>n</mi>
+<mo>-</mo>
+<mn>1</mn>
+<mo>)</mo>
+<mi>d</mi>
+</math>
+</div>
+<p>where <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>a</mi></math> is the first term, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>d</mi></math> is the common difference, and <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi></math> is the position of the term.</p>
+</section>
+
+<section title="Proof of the Sum Formula">
+<p>The <b>sum of the first n terms</b> is called a series. We write this as <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>S</mi><mi>n</mi></msub></math>.</p>
+<p>We can find the formula for <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>S</mi><mi>n</mi></msub></math> by writing the sum forwards and backwards.</p>
+<ul class="proof">
+<li class="model">Write the sum forwards: <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>S</mi><mi>n</mi></msub><mo>=</mo><mi>a</mi><mo>+</mo><mo>(</mo><mi>a</mi><mo>+</mo><mi>d</mi><mo>)</mo><mo>+</mo><mo>...</mo><mo>+</mo><msub><mi>u</mi><mi>n</mi></msub></math></li>
+<li class="model">Write the sum backwards: <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>S</mi><mi>n</mi></msub><mo>=</mo><msub><mi>u</mi><mi>n</mi></msub><mo>+</mo><mo>...</mo><mo>+</mo><mo>(</mo><mi>a</mi><mo>+</mo><mi>d</mi><mo>)</mo><mo>+</mo><mi>a</mi></math></li>
+<li class="model">Add the two equations together. Each pair of terms adds up to <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mi>a</mi><mo>+</mo><msub><mi>u</mi><mi>n</mi></msub><mo>)</mo></math>.</li>
+<li class="model">There are <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi></math> pairs. So, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn><msub><mi>S</mi><mi>n</mi></msub><mo>=</mo><mi>n</mi><mo>(</mo><mi>a</mi><mo>+</mo><msub><mi>u</mi><mi>n</mi></msub><mo>)</mo></math>.</li>
+<li class="model">Divide by 2: <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>S</mi><mi>n</mi></msub><mo>=</mo><mfrac><mi>n</mi><mn>2</mn></mfrac><mo>(</mo><mi>a</mi><mo>+</mo><msub><mi>u</mi><mi>n</mi></msub><mo>)</mo></math>.</li>
+<li class="model">Substitute <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>u</mi><mi>n</mi></msub><mo>=</mo><mi>a</mi><mo>+</mo><mo>(</mo><mi>n</mi><mo>-</mo><mn>1</mn><mo>)</mo><mi>d</mi></math> into the bracket.</li>
+<li class="model">This gives the final formula:</li>
+</ul>
+<p>The formula for the sum of the first <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi></math> terms is:</p>
+<div class="textbox model">
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+<msub><mi>S</mi><mi>n</mi></msub>
+<mo>=</mo>
+<mfrac><mi>n</mi><mn>2</mn></mfrac>
+<mo>(</mo>
+<mn>2</mn><mi>a</mi>
+<mo>+</mo>
+<mo>(</mo><mi>n</mi><mo>-</mo><mn>1</mn><mo>)</mo><mi>d</mi>
+<mo>)</mo>
+</math>
+</div>
+<p>where <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>a</mi></math> is the first term, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>d</mi></math> is the common difference, and <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi></math> is the number of terms.</p>
+</section>
+
+<section title="Examples">
+<p><b>Example 1:</b> Find the 10th term and the sum of the first 10 terms of the arithmetic sequence: 3, 7, 11, 15, ...</p>
+<ul class="answer">
+<li class="model">Identify the first term: <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>a</mi><mo>=</mo><mn>3</mn></math>.</li>
+<li class="model">Identify the common difference: <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>d</mi><mo>=</mo><mn>7</mn><mo>-</mo><mn>3</mn><mo>=</mo><mn>4</mn></math>.</li>
+<li class="model">Find the 10th term using the formula: <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>u</mi><mn>10</mn></msub><mo>=</mo><mn>3</mn><mo>+</mo><mo>(</mo><mn>10</mn><mo>-</mo><mn>1</mn><mo>)</mo><mo>(</mo><mn>4</mn><mo>)</mo></math>.</li>
+<li class="model">Calculate the 10th term: <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>u</mi><mn>10</mn></msub><mo>=</mo><mn>3</mn><mo>+</mo><mn>36</mn><mo>=</mo><mn>39</mn></math>.</li>
+<li class="model">Find the sum of the first 10 terms: <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>S</mi><mn>10</mn></msub><mo>=</mo><mfrac><mn>10</mn><mn>2</mn></mfrac><mo>(</mo><mn>2</mn><mo>(</mo><mn>3</mn><mo>)</mo><mo>+</mo><mo>(</mo><mn>10</mn><mo>-</mo><mn>1</mn><mo>)</mo><mo>(</mo><mn>4</mn><mo>)</mo><mo>)</mo></math>.</li>
+<li class="model">Calculate the sum: <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>S</mi><mn>10</mn></msub><mo>=</mo><mn>5</mn><mo>(</mo><mn>6</mn><mo>+</mo><mn>36</mn><mo>)</mo><mo>=</mo><mn>5</mn><mo>(</mo><mn>42</mn><mo>)</mo><mo>=</mo><mn>210</mn></math>.</li>
+</ul>
+
+<p><b>Example 2:</b> The 3rd term of an arithmetic sequence is 14. The 7th term is 30. Find the first term and the common difference. Hence, find the sum of the first 20 terms.</p>
+<ul class="answer">
+<li class="model">Write an equation for the 3rd term: <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>a</mi><mo>+</mo><mn>2</mn><mi>d</mi><mo>=</mo><mn>14</mn></math> (Equation 1).</li>
+<li class="model">Write an equation for the 7th term: <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>a</mi><mo>+</mo><mn>6</mn><mi>d</mi><mo>=</mo><mn>30</mn></math> (Equation 2).</li>
+<li class="model">Subtract Equation 1 from Equation 2: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn><mi>d</mi><mo>=</mo><mn>16</mn></math>.</li>
+<li class="model">Solve for the common difference: <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>d</mi><mo>=</mo><mn>4</mn></math>.</li>
+<li class="model">Substitute <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>d</mi><mo>=</mo><mn>4</mn></math> into Equation 1: <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>a</mi><mo>+</mo><mn>2</mn><mo>(</mo><mn>4</mn><mo>)</mo><mo>=</mo><mn>14</mn></math>.</li>
+<li class="model">Solve for the first term: <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>a</mi><mo>+</mo><mn>8</mn><mo>=</mo><mn>14</mn></math>, so <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>a</mi><mo>=</mo><mn>6</mn></math>.</li>
+<li class="model">Use the sum formula for <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi><mo>=</mo><mn>20</mn></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>S</mi><mn>20</mn></msub><mo>=</mo><mfrac><mn>20</mn><mn>2</mn></mfrac><mo>(</mo><mn>2</mn><mo>(</mo><mn>6</mn><mo>)</mo><mo>+</mo><mo>(</mo><mn>20</mn><mo>-</mo><mn>1</mn><mo>)</mo><mo>(</mo><mn>4</mn><mo>)</mo><mo>)</mo></math>.</li>
+<li class="model">Calculate the sum: <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>S</mi><mn>20</mn></msub><mo>=</mo><mn>10</mn><mo>(</mo><mn>12</mn><mo>+</mo><mn>76</mn><mo>)</mo><mo>=</mo><mn>10</mn><mo>(</mo><mn>88</mn><mo>)</mo><mo>=</mo><mn>880</mn></math>.</li>
+</ul>
+</section>
+
+<section title="Practice">
+<ol class="questions">
+<li>
+<p>Find the 15th term of the arithmetic sequence: 5, 9, 13, 17, ...</p>
+<ul class="answer">
+<li class="model"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>a</mi><mo>=</mo><mn>5</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>d</mi><mo>=</mo><mn>4</mn></math></li>
+<li class="model"><math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>u</mi><mn>15</mn></msub><mo>=</mo><mn>5</mn><mo>+</mo><mo>(</mo><mn>15</mn><mo>-</mo><mn>1</mn><mo>)</mo><mo>(</mo><mn>4</mn><mo>)</mo></math></li>
+<li class="model"><math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>u</mi><mn>15</mn></msub><mo>=</mo><mn>5</mn><mo>+</mo><mn>56</mn><mo>=</mo><mn>61</mn></math></li>
+</ul>
+</li>
+<li>
+<p>Find the sum of the first 12 terms of the arithmetic sequence: 2, 5, 8, 11, ...</p>
+<ul class="answer">
+<li class="model"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>a</mi><mo>=</mo><mn>2</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>d</mi><mo>=</mo><mn>3</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi><mo>=</mo><mn>12</mn></math></li>
+<li class="model"><math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>S</mi><mn>12</mn></msub><mo>=</mo><mfrac><mn>12</mn><mn>2</mn></mfrac><mo>(</mo><mn>2</mn><mo>(</mo><mn>2</mn><mo>)</mo><mo>+</mo><mo>(</mo><mn>12</mn><mo>-</mo><mn>1</mn><mo>)</mo><mo>(</mo><mn>3</mn><mo>)</mo><mo>)</mo></math></li>
+<li class="model"><math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>S</mi><mn>12</mn></msub><mo>=</mo><mn>6</mn><mo>(</mo><mn>4</mn><mo>+</mo><mn>33</mn><mo>)</mo><mo>=</mo><mn>6</mn><mo>(</mo><mn>37</mn><mo>)</mo><mo>=</mo><mn>222</mn></math></li>
+</ul>
+</li>
+<li>
+<p>The 4th term of an arithmetic sequence is 19. The 8th term is 35. Find the first term and the common difference.</p>
+<ul class="answer">
+<li class="model"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>a</mi><mo>+</mo><mn>3</mn><mi>d</mi><mo>=</mo><mn>19</mn></math> (Equation 1)</li>
+<li class="model"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>a</mi><mo>+</mo><mn>7</mn><mi>d</mi><mo>=</mo><mn>35</mn></math> (Equation 2)</li>
+<li class="model">Subtract Equation 1 from Equation 2: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn><mi>d</mi><mo>=</mo><mn>16</mn></math></li>
+<li class="model">Solve for the common difference: <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>d</mi><mo>=</mo><mn>4</mn></math></li>
+<li class="model">Substitute into Equation 1: <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>a</mi><mo>+</mo><mn>12</mn><mo>=</mo><mn>19</mn></math></li>
+<li class="model">Solve for the first term: <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>a</mi><mo>=</mo><mn>7</mn></math></li>
+</ul>
+</li>
+<li>
+<p>Find the sum of the first 50 positive odd numbers.</p>
+<ul class="answer">
+<li class="model">The sequence of positive odd numbers is 1, 3, 5, 7, ...</li>
+<li class="model"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>a</mi><mo>=</mo><mn>1</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>d</mi><mo>=</mo><mn>2</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi><mo>=</mo><mn>50</mn></math></li>
+<li class="model"><math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>S</mi><mn>50</mn></msub><mo>=</mo><mfrac><mn>50</mn><mn>2</mn></mfrac><mo>(</mo><mn>2</mn><mo>(</mo><mn>1</mn><mo>)</mo><mo>+</mo><mo>(</mo><mn>50</mn><mo>-</mo><mn>1</mn><mo>)</mo><mo>(</mo><mn>2</mn><mo>)</mo><mo>)</mo></math></li>
+<li class="model"><math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>S</mi><mn>50</mn></msub><mo>=</mo><mn>25</mn><mo>(</mo><mn>2</mn><mo>+</mo><mn>98</mn><mo>)</mo><mo>=</mo><mn>25</mn><mo>(</mo><mn>100</mn><mo>)</mo><mo>=</mo><mn>2500</mn></math></li>
+</ul>
+</li>
+<li>
+<p>An arithmetic sequence has a first term of 20 and a common difference of -2. Find the value of <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi></math> for which the sum of the first <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi></math> terms is maximised.</p>
+<ul class="answer">
+<li class="model">The sum is maximised when we add all the positive terms.</li>
+<li class="model">Find when the terms become negative: <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>u</mi><mi>n</mi></msub><mo>></mo><mn>0</mn></math></li>
+<li class="model"><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20</mn><mo>+</mo><mo>(</mo><mi>n</mi><mo>-</mo><mn>1</mn><mo>)</mo><mo>(</mo><mo>-</mo><mn>2</mn><mo>)</mo><mo>></mo><mn>0</mn></math></li>
+<li class="model"><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20</mn><mo>-</mo><mn>2</mn><mi>n</mi><mo>+</mo><mn>2</mn><mo>></mo><mn>0</mn></math></li>
+<li class="model"><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>22</mn><mo>></mo><mn>2</mn><mi>n</mi></math>, so <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi><mo><</mo><mn>11</mn></math></li>
+<li class="model">The 10th term is positive (<math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>u</mi><mn>10</mn></msub><mo>=</mo><mn>2</mn></math>), and the 11th term is zero (<math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>u</mi><mn>11</mn></msub><mo>=</mo><mn>0</mn></math>).</li>
+<li class="model">The sum is maximised at <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi><mo>=</mo><mn>10</mn></math> (or <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi><mo>=</mo><mn>11</mn></math>).</li>
+</ul>
+</li>
+<li>
+<p>The sum of the first <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi></math> terms of an arithmetic series is given by <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>S</mi><mi>n</mi></msub><mo>=</mo><mn>3</mn><msup><mi>n</mi><mn>2</mn></msup><mo>+</mo><mn>5</mn><mi>n</mi></math>. Find the first term and the common difference.</p>
+<ul class="answer">
+<li class="model">The first term is equal to <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>S</mi><mn>1</mn></msub></math>.</li>
+<li class="model"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>a</mi><mo>=</mo><msub><mi>S</mi><mn>1</mn></msub><mo>=</mo><mn>3</mn><mo>(</mo><mn>1</mn><mo>)</mo><mo>+</mo><mn>5</mn><mo>(</mo><mn>1</mn><mo>)</mo><mo>=</mo><mn>8</mn></math></li>
+<li class="model">The second term is <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>u</mi><mn>2</mn></msub><mo>=</mo><msub><mi>S</mi><mn>2</mn></msub><mo>-</mo><msub><mi>S</mi><mn>1</mn></msub></math></li>
+<li class="model"><math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>S</mi><mn>2</mn></msub><mo>=</mo><mn>3</mn><mo>(</mo><mn>4</mn><mo>)</mo><mo>+</mo><mn>5</mn><mo>(</mo><mn>2</mn><mo>)</mo><mo>=</mo><mn>22</mn></math></li>
+<li class="model"><math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>u</mi><mn>2</mn></msub><mo>=</mo><mn>22</mn><mo>-</mo><mn>8</mn><mo>=</mo><mn>14</mn></math></li>
+<li class="model">The common difference is <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>d</mi><mo>=</mo><msub><mi>u</mi><mn>2</mn></msub><mo>-</mo><msub><mi>u</mi><mn>1</mn></msub><mo>=</mo><mn>14</mn><mo>-</mo><mn>8</mn><mo>=</mo><mn>6</mn></math></li>
+</ul>
+</li>
+</ol>
+</section>
+
+</div>
+
+    </main>
+    <div id="global-menu"></div>
+
+    </body>
+</html>

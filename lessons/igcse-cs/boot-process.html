@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="color-scheme" content="light dark">
+
+        <title>Boot Process</title>
+
+        <link rel="stylesheet" href="/lc/libs/picocss/pico.conditional.yellow.css" />
+        <link rel="stylesheet" href="/lc/css/base.css?v=0" />
+
+        <script>
+            window.lc = {"files": {}}
+        </script>
+        <script src="/lc/artifacts/B5XUKUQU.js" type="module"></script>
+        
+    
+    <link rel="icon" type="image/png" href="/lc/lessons/img/logo.png" />
+
+    
+
+    </head>
+    <body>
+        
+    <header class="container">
+        <nav id="title-nav" class="not-printed">
+            
+    <div class="pico">
+        <img src="/lc/lessons/img/logo.png" />
+        <a href="/lc/lessons/">
+            DHHQ Maths &amp; CS
+        </a>
+    </div>
+    <div>
+        <strong>Boot Process</strong>
+    </div>
+
+        </nav>
+    </header>
+    <main id="centre-column" class="container">
+        
+<div class="handout hidden">
+<h1>How a Computer Starts Up</h1>
+
+<section title="Introduction">
+<p>When you press the power button, the computer does not load the Operating System (OS) immediately.</p>
+<p>It follows a specific sequence called the <b>boot process</b>.</p>
+<p>This process ensures the hardware is working correctly before loading any software.</p>
+</section>
+
+<section title="Key Vocabulary">
+<ul class="vocabulary">
+<li><b>BIOS</b> (基本输入输出系统) - <span class="model">Firmware in ROM that starts the computer.</span></li>
+<li><b>POST</b> (加电自检) - <span class="model">A hardware check run by the BIOS.</span></li>
+<li><b>Bootloader</b> (引导加载程序) - <span class="model">A program that loads the OS into RAM.</span></li>
+<li><b>Device driver</b> (设备驱动程序) - <span class="model">Software that lets the OS use specific hardware.</span></li>
+</ul>
+</section>
+
+<section title="The Boot Process">
+<p>The diagram below shows the steps the computer takes when it is turned on.</p>
+<svg width="100%" height="280" viewBox="0 0 600 280">
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M 0 0 L 10 5 L 0 10 z" fill="black"></path>
+</marker>
+</defs>
+
+<rect x="225" y="10" width="150" height="30" fill="#f0f0f0" stroke="black"></rect>
+<text x="300" y="30" text-anchor="middle" font-family="sans-serif" font-size="14">Power On</text>
+
+<line x1="300" y1="40" x2="300" y2="60" stroke="black" marker-end="url(#arrow)"></line>
+
+<rect x="200" y="60" width="200" height="30" fill="#e0e0e0" stroke="black"></rect>
+<text x="300" y="80" text-anchor="middle" font-family="sans-serif" font-size="14">Fetch BIOS from ROM</text>
+
+<line x1="300" y1="90" x2="300" y2="110" stroke="black" marker-end="url(#arrow)"></line>
+
+<rect x="200" y="110" width="200" height="30" fill="#e0e0e0" stroke="black"></rect>
+<text x="300" y="130" text-anchor="middle" font-family="sans-serif" font-size="14">Run POST (Check Hardware)</text>
+
+<line x1="300" y1="140" x2="300" y2="160" stroke="black" marker-end="url(#arrow)"></line>
+
+<rect x="200" y="160" width="200" height="30" fill="#e0e0e0" stroke="black"></rect>
+<text x="300" y="180" text-anchor="middle" font-family="sans-serif" font-size="14">Run Bootloader</text>
+
+<line x1="300" y1="190" x2="300" y2="210" stroke="black" marker-end="url(#arrow)"></line>
+
+<rect x="175" y="210" width="250" height="50" fill="#d0d0d0" stroke="black"></rect>
+<text x="300" y="230" text-anchor="middle" font-family="sans-serif" font-size="14">Load OS into RAM</text>
+<text x="300" y="250" text-anchor="middle" font-family="sans-serif" font-size="14">Load Device Drivers</text>
+</svg>
+</section>
+
+<section title="Core Definition">
+<p>The main goal of the start-up sequence is defined as follows:</p>
+<div class="textbox model">
+<p>The <b>boot process</b> is the sequence of operations that loads the Operating System from secondary storage into RAM when a computer is turned on.</p>
+</div>
+</section>
+
+<section title="Cloze Exercise">
+<p>Complete the sentences using the correct technical terms.</p>
+<p>When a computer is turned on, the CPU fetches instructions from the <span class="model">BIOS</span> stored in <span class="model">ROM</span>.</p>
+<p>It first runs the <span class="model">POST</span> to check the hardware.</p>
+<p>Next, a small program called a <span class="model">bootloader</span> finds the Operating System on the <span class="model">secondary storage</span>.</p>
+<p>Finally, it loads the OS into <span class="model">RAM</span> so the computer can be used.</p>
+</section>
+
+<section title="Comprehension Questions">
+<ol class="questions">
+<li>
+<p>Why is the BIOS stored in ROM and not RAM?</p>
+<ul class="answer">
+<li class="model">ROM is non-volatile memory.</li>
+<li class="model">It keeps the BIOS instructions when the computer is turned off.</li>
+<li class="model">RAM is volatile and loses its data without power.</li>
+</ul>
+</li>
+<li>
+<p>What things does the POST check?</p>
+<ul class="answer">
+<li class="model">The POST checks that the RAM is working correctly.</li>
+<li class="model">It may also do security checks and look for a working display, keyboard etc.</li>
+</ul>
+</li>
+<li>
+<p>Explain the role of the bootloader in the start-up process.</p>
+<ul class="answer">
+<li class="model">The bootloader is a small program stored on the secondary storage.</li>
+<li class="model">Its job is to find and load the Operating System.</li>
+</ul>
+</li>
+<li>
+<p>Why are device drivers written in a low level language?</p>
+<ul class="answer">
+<li class="model">Device drivers need to precisely control the hardware.</li>
+<li class="model">This is not possible for high level languages.</li>
+<li class="model">Use of a low level language is also important for efficiency.</li>
+</ul>
+</li>
+</ol>
+</section>
+
+</div>
+
+    </main>
+    <div id="global-menu"></div>
+
+    </body>
+</html>
